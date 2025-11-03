@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom Tailwind Config -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              'sans': ['Inter', 'system-ui', 'sans-serif'],
+            },
+            colors: {
+              primary: {
+                50: '#eff6ff',
+                500: '#3b82f6',
+                600: '#2563eb',
+                700: '#1d4ed8',
+              },
+              secondary: {
+                50: '#f8fafc',
+                500: '#64748b',
+                600: '#475569',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - Provider - Staff Allocation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-br from-slate-50 to-blue-50 min-h-screen font-sans">
+    <div class="main-container">
+        <header class="bg-white/90 backdrop-blur-md rounded-xl shadow-lg p-6 mb-6 border border-gray-200">
+            <h1>Provider Portal: Healthy Homes Care</h1>
+            <nav>
+                <span>[user_icon] j.doe@healthyhomes.com</span>
+            </nav>
+        </header>
+
+        <main class="content-area">
+            <div class="page-header">
+                <h2>New & Unallocated Bookings</h2>
+            </div>
+            
+            <div class="data-table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Booking ID</th>
+                            <th>Client Address</th>
+                            <th>Services</th>
+                            <th>Status</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>BK-2025-08-002</td>
+                            <td>456 Oak Ave, Sydney East</td>
+                            <td>Personal Care</td>
+                            <td><span class="status-unallocated">Unallocated</span></td>
+                            <td><a href="#">Allocate Staff</a></td>
+                        </tr>
+                        <tr>
+                            <td>BK-2025-08-003</td>
+                            <td>789 Pine Ln, VIC North</td>
+                            <td>Nursing</td>
+                            <td><span class="status-unallocated">Unallocated</span></td>
+                            <td><a href="#">Allocate Staff</a></td>
+                        </tr>
+                        <tr>
+                            <td>BK-2025-08-001</td>
+                            <td>123 Sample St, Campbelltown</td>
+                            <td>Nursing, Personal Care</td>
+                            <td><span class="status-allocated">Allocated: A. Smith, B. Jones</span></td>
+                            <td><a href="#">View/Edit Allocation</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- This would typically be a modal -->
+            <div class="modal-container">
+                <h3>Allocate Staff to Booking BK-2025-08-002</h3>
+                <div class="form-group">
+                    <label>Select Staff Member(s)</label>
+                    <div class="checkbox-group">
+                        <div><input type="checkbox" id="staff1"><label for="staff1">Alice Smith</label></div>
+                        <div><input type="checkbox" id="staff2"><label for="staff2">Bob Jones</label></div>
+                        <div><input type="checkbox" id="staff3"><label for="staff3">Charlie Day</label></div>
+                    </div>
+                </div>
+                 <div class="form-actions">
+                    <button class="btn-primary">Confirm & Notify Staff</button>
+                    <button class="btn-secondary">Cancel</button>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

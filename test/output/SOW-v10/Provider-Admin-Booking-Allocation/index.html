@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - Provider Admin: Booking Allocation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="wireframe-container">
+        <header class="header">
+            <h1>Booking Allocation</h1>
+        </header>
+
+        <section class="content">
+            <h2>New & Unallocated Bookings</h2>
+            
+            <div class="booking-card">
+                <div class="booking-details">
+                    <h3>Booking BK-00125</h3>
+                    <p><strong>Client:</strong> Chen Wei</p>
+                    <p><strong>Service:</strong> Personal Care</p>
+                    <p><strong>Date:</strong> 15 Oct 2025, 10:00 AM</p>
+                </div>
+                <div class="allocation-form">
+                    <label>Allocate Staff (1 of 1 required)</label>
+                    <div class="staff-allocation-item">
+                        <select class="form-control">
+                            <option>Select staff member...</option>
+                            <option>Sarah Connor</option>
+                            <option>Kyle Reese</option>
+                        </select>
+                        <button class="btn">[+]</button>
+                    </div>
+                    <button class="btn btn-primary">Allocate & Notify Staff</button>
+                </div>
+            </div>
+
+            <div class="booking-card">
+                <div class="booking-details">
+                    <h3>Booking BK-00127</h3>
+                    <p><strong>Client:</strong> David Kim</p>
+                    <p><strong>Service:</strong> Nursing (2 staff required)</p>
+                    <p><strong>Date:</strong> 16 Oct 2025, 02:00 PM</p>
+                </div>
+                <div class="allocation-form">
+                    <label>Allocate Staff (0 of 2 required)</label>
+                    <div class="staff-allocation-item">
+                        <select class="form-control">
+                            <option>Select staff member...</option>
+                        </select>
+                         <button class="btn">[+]</button>
+                    </div>
+                    <button class="btn btn-primary">Allocate & Notify Staff</button>
+                </div>
+            </div>
+        </section>
+    </div>
+</body>
+</html>

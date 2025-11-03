@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom Tailwind Config -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              'sans': ['Inter', 'system-ui', 'sans-serif'],
+            },
+            colors: {
+              primary: {
+                50: '#eff6ff',
+                500: '#3b82f6',
+                600: '#2563eb',
+                700: '#1d4ed8',
+              },
+              secondary: {
+                50: '#f8fafc',
+                500: '#64748b',
+                600: '#475569',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - Expense Management Report</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-br from-slate-50 to-blue-50 min-h-screen font-sans">
+    <div class="container">
+        <header class="page-header">
+            <h1>Expense Management</h1>
+        </header>
+
+        <section class="filters-section">
+            <div class="filter-group">
+                <label for="date-range">Date Range</label>
+                <input type="text" id="date-range" value="01/08/2025 - 31/08/2025">
+            </div>
+            <div class="filter-group">
+                <label for="status">Status</label>
+                <select id="status"><option>Pending Approval</option><option>Approved</option><option>Rejected</option></select>
+            </div>
+            <div class="filter-group">
+                <label for="employee">Employee</label>
+                <select id="employee"><option>All Employees</option></select>
+            </div>
+            <button class="btn-secondary">Apply Filters</button>
+        </section>
+
+        <section class="report-table-section">
+            <div class="table-header">
+                <h3>Travel Expense Claims</h3>
+                <div class="table-actions">
+                    <button class="bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-white font-medium px-6 py-3 rounded-lg shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-200">Approve Selected</button>
+                    <button class="btn-secondary">Reject Selected</button>
+                </div>
+            </div>
+            <table>
+                <thead>
+                    <tr>
+                        <th><input type="checkbox"></th>
+                        <th>Date</th>
+                        <th>Employee</th>
+                        <th>Trip Details</th>
+                        <th>Distance (km)</th>
+                        <th>Claim Amount (INR)</th>
+                        <th>Status</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><input type="checkbox"></td>
+                        <td>2025-08-28</td>
+                        <td>John Doe</td>
+                        <td>Trip from Office to Client Site</td>
+                        <td>25.3</td>
+                        <td>177.10</td>
+                        <td>Pending Approval</td>
+                        <td><a href="#">View Details</a></td>
+                    </tr>
+                    <tr>
+                        <td><input type="checkbox"></td>
+                        <td>2025-08-28</td>
+                        <td>Jane Smith</td>
+                        <td>Morning Field Visits</td>
+                        <td>60.1</td>
+                        <td>420.70</td>
+                        <td>Pending Approval</td>
+                        <td><a href="#">View Details</a></td>
+                    </tr>
+                    <tr>
+                        <td><input type="checkbox"></td>
+                        <td>2025-08-27</td>
+                        <td>Raj Patel</td>
+                        <td>Full Day Travel</td>
+                        <td>120.0</td>
+                        <td>840.00</td>
+                        <td>Approved</td>
+                        <td><a href="#">View Details</a></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </div>
+</body>
+</html>

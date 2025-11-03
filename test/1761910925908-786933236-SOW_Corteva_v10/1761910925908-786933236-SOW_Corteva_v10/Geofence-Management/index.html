@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom Tailwind Config -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              'sans': ['Inter', 'system-ui', 'sans-serif'],
+            },
+            colors: {
+              primary: {
+                50: '#eff6ff',
+                500: '#3b82f6',
+                600: '#2563eb',
+                700: '#1d4ed8',
+              },
+              secondary: {
+                50: '#f8fafc',
+                500: '#64748b',
+                600: '#475569',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - Geofence Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-br from-slate-50 to-blue-50 min-h-screen font-sans">
+    <div class="max-w-7xl mx-auto p-6">
+        <header class="bg-white/80 backdrop-blur-md shadow-lg border-b border-gray-200">
+            <h1>Vehicle Tracking System</h1>
+            <div class="header-controls">
+                <span>[user] admin@corteva.com</span>
+                <select name="language" id="language">
+                    <option value="en">English</option>
+                    <option value="hi">Hindi</option>
+                </select>
+                <span>[logout]</span>
+            </div>
+        </header>
+
+        <div class="geofence-layout">
+            <aside class="sidebar">
+                <div class="sidebar-header">
+                    <h3>Geofences</h3>
+                    <button class="bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-white font-medium px-6 py-3 rounded-lg shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-200">[+] Create New Geofence</button>
+                </div>
+                <ul class="geofence-list">
+                    <li class="geofence-item">
+                        <strong>Pune City Limits</strong>
+                        <span>[edit]</span>
+                    </li>
+                    <li class="geofence-item active">
+                        <strong>Mumbai Restricted Zone</strong>
+                        <span>[edit]</span>
+                    </li>
+                    <li class="geofence-item">
+                        <strong>North Region</strong>
+                        <span>[edit]</span>
+                    </li>
+                </ul>
+                <div class="sidebar-details card">
+                    <h4>Create / Edit Geofence</h4>
+                    <div class="form-group">
+                        <label for="geofence-name">Geofence Name</label>
+                        <input type="text" id="geofence-name" value="Mumbai Restricted Zone">
+                    </div>
+                    <div class="form-group">
+                        <label>Alert Rules</label>
+                        <div>
+                            <input type="checkbox" id="alert-entry" checked> <label for="alert-entry">Alert on Entry</label>
+                        </div>
+                        <div>
+                            <input type="checkbox" id="alert-exit"> <label for="alert-exit">Alert on Exit</label>
+                        </div>
+                    </div>
+                    <button class="bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-white font-medium px-6 py-3 rounded-lg shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-200">Save Geofence</button>
+                </div>
+            </aside>
+            <main class="map-container">
+                <div class="image-placeholder full-height-map">
+                    <span>[Map with geofence drawing tools and display]</span>
+                </div>
+                <div class="map-controls drawing-tools">
+                    <span>[select]</span>
+                    <span>[draw polygon]</span>
+                    <span>[draw circle]</span>
+                    <span>[delete point]</span>
+                </div>
+            </main>
+        </div>
+    </div>
+</body>
+</html>

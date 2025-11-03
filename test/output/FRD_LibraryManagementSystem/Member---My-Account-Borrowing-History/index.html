@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - Member - My Account</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="logo">LMS</div>
+        <div class="user-info">John Doe | <a href="#">My Account</a> | <a href="#">Logout</a></div>
+    </header>
+    <main class="main-content">
+        <h1>My Account</h1>
+        <section class="module-section">
+            <h2>Member Details</h2>
+            <p><strong>Name:</strong> John Doe</p>
+            <p><strong>Member ID:</strong> S12345</p>
+            <p><strong>Contact:</strong> john.doe@example.com</p>
+        </section>
+        <section class="module-section">
+            <h2>Currently Borrowed Books</h2>
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>Book Title</th>
+                        <th>Date Borrowed</th>
+                        <th>Due Date</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>The Design of Everyday Things</td>
+                        <td>01-Aug-2025</td>
+                        <td>22-Aug-2025</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        <section class="module-section">
+            <h2>Borrowing History</h2>
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>Book Title</th>
+                        <th>Date Borrowed</th>
+                        <th>Date Returned</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>A Book I Read Before</td>
+                        <td>10-Jul-2025</td>
+                        <td>31-Jul-2025</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        <section class="module-section">
+            <h2>Pending Fines</h2>
+            <div class="fines-box">
+                <p><strong>Total Due:</strong> $ 0.00</p>
+                <button class="btn" disabled>Pay Fines</button>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

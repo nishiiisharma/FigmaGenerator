@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom Tailwind Config -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              'sans': ['Inter', 'system-ui', 'sans-serif'],
+            },
+            colors: {
+              primary: {
+                50: '#eff6ff',
+                500: '#3b82f6',
+                600: '#2563eb',
+                700: '#1d4ed8',
+              },
+              secondary: {
+                50: '#f8fafc',
+                500: '#64748b',
+                600: '#475569',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - Member - My Account</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-br from-slate-50 to-blue-50 min-h-screen font-sans">
+    <header class="bg-white/80 backdrop-blur-md shadow-lg border-b border-gray-200">
+        <div class="logo">LMS</div>
+        <div class="user-info">John Doe | <a href="#">My Account</a> | <a href="#">Logout</a></div>
+    </header>
+    <main class="main-content">
+        <h1>My Account</h1>
+        <section class="module-section">
+            <h2>Member Details</h2>
+            <p><strong>Name:</strong> John Doe</p>
+            <p><strong>Member ID:</strong> S12345</p>
+            <p><strong>Contact:</strong> john.doe@example.com</p>
+        </section>
+        <section class="module-section">
+            <h2>Currently Borrowed Books</h2>
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>Book Title</th>
+                        <th>Date Borrowed</th>
+                        <th>Due Date</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>The Design of Everyday Things</td>
+                        <td>01-Aug-2025</td>
+                        <td>22-Aug-2025</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        <section class="module-section">
+            <h2>Borrowing History</h2>
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>Book Title</th>
+                        <th>Date Borrowed</th>
+                        <th>Date Returned</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>A Book I Read Before</td>
+                        <td>10-Jul-2025</td>
+                        <td>31-Jul-2025</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        <section class="module-section">
+            <h2>Pending Fines</h2>
+            <div class="fines-box">
+                <p><strong>Total Due:</strong> $ 0.00</p>
+                <button class="bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-white font-medium px-6 py-3 rounded-lg shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-200" disabled>Pay Fines</button>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

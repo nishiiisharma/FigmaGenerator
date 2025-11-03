@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom Tailwind Config -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              'sans': ['Inter', 'system-ui', 'sans-serif'],
+            },
+            colors: {
+              primary: {
+                50: '#eff6ff',
+                500: '#3b82f6',
+                600: '#2563eb',
+                700: '#1d4ed8',
+              },
+              secondary: {
+                50: '#f8fafc',
+                500: '#64748b',
+                600: '#475569',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - Employee Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-br from-slate-50 to-blue-50 min-h-screen font-sans">
+    <div class="app-layout">
+        <aside class="sidebar">
+            <h2 class="sidebar-header">OABS</h2>
+            <nav class="sidebar-nav">
+                <a href="#" class="nav-item">Dashboard</a>
+                <a href="#" class="nav-item">Appointments</a>
+                <a href="#" class="nav-item active">Employee Management</a>
+                <a href="#" class="nav-item">Company Management</a>
+                <a href="#" class="nav-item">Store Management</a>
+                <a href="#" class="nav-item">Room Management</a>
+                <a href="#" class="nav-item">Service Management</a>
+                <a href="#" class="nav-item">Role Management</a>
+                <a href="#" class="nav-item">Permission Management</a>
+            </nav>
+        </aside>
+        <main class="main-content">
+            <header class="bg-white/80 backdrop-blur-md shadow-lg border-b border-gray-200">
+                <h1>Employee Management</h1>
+                <div class="header-actions">
+                    <div class="language-selector">Language [EN]</div>
+                    <div class="user-profile">User Name [v]</div>
+                </div>
+            </header>
+
+            <div class="container">
+                <div class="toolbar">
+                    <div class="search-bar">
+                        <input type="text" placeholder="Search employees by name...">
+                    </div>
+                </div>
+
+                <div class="bulk-action-bar">
+                    <span>2 items selected</span>
+                    <button class="bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-white font-medium px-6 py-3 rounded-lg shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-200">Activate</button>
+                    <button class="btn-secondary">Inactivate</button>
+                </div>
+
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th><input type="checkbox"></th>
+                                <th>Name</th>
+                                <th>Email</th>
+                                <th>Role</th>
+                                <th>Status</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><input type="checkbox"></td>
+                                <td>Dr. John Doe</td>
+                                <td>john.doe@example.com</td>
+                                <td>Optometrist</td>
+                                <td><span class="status-active">[Active]</span></td>
+                                <td><a href="#">[View]</a></td>
+                            </tr>
+                            <tr>
+                                <td><input type="checkbox"></td>
+                                <td>Jane Smith</td>
+                                <td>jane.smith@example.com</td>
+                                <td>Store Manager</td>
+                                <td><span class="status-active">[Active]</span></td>
+                                <td><a href="#">[View]</a></td>
+                            </tr>
+                            <tr>
+                                <td><input type="checkbox"></td>
+                                <td>Peter Jones</td>
+                                <td>peter.jones@example.com</td>
+                                <td>Optometrist</td>
+                                <td><span class="status-inactive">[Inactive]</span></td>
+                                <td><a href="#">[View]</a></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <div class="pagination">
+                        <a href="#">Previous</a>
+                        <span>Page 1 of 5</span>
+                        <a href="#">Next</a>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

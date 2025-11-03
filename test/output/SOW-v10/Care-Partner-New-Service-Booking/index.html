@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - Care Partner: New Service Booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="wireframe-container">
+        <header class="header">
+            <h1>New Service Booking</h1>
+        </header>
+
+        <section class="form-section">
+            <h2>Client Details</h2>
+            <div class="form-group">
+                <label for="client-name">Client Name</label>
+                <input type="text" id="client-name" class="form-control" placeholder="Search existing or enter new...">
+            </div>
+            <div class="form-group">
+                <label for="client-contact">Client Contact Info</label>
+                <input type="text" id="client-contact" class="form-control">
+            </div>
+            <div class="form-group">
+                <label for="client-address">Client Address</label>
+                <textarea id="client-address" class="form-control" rows="3"></textarea>
+            </div>
+        </section>
+
+        <section class="form-section">
+            <h2>Booking Details</h2>
+            <div class="service-item">
+                <div class="form-group">
+                    <label for="service-type-1">Service 1</label>
+                    <select id="service-type-1" class="form-control">
+                        <option>Select Service Type...</option>
+                        <option>Nursing</option>
+                        <option>Personal Care</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="service-region-1">Service Region</label>
+                    <select id="service-region-1" class="form-control">
+                        <option>Select Service Region...</option>
+                        <option>Sydney East</option>
+                        <option>VIC North</option>
+                    </select>
+                </div>
+            </div>
+            <button class="btn btn-secondary">[+] Add Another Service</button>
+        </section>
+        
+        <section class="form-section">
+            <h2>Provider Assignment</h2>
+            <p>System suggestion: <strong>Healthy Homes Care</strong> (Compliant, available)</p>
+            <div class="form-group">
+                <label for="provider-assign">Assign Provider</label>
+                <select id="provider-assign" class="form-control">
+                    <option>Choose from suggested list or manually assign...</option>
+                    <option>Healthy Homes Care</option>
+                    <option>Elite Nursing Co.</option>
+                </select>
+            </div>
+        </section>
+
+        <div class="form-actions">
+            <button class="btn">Create Booking & Generate PO</button>
+        </div>
+    </div>
+</body>
+</html>

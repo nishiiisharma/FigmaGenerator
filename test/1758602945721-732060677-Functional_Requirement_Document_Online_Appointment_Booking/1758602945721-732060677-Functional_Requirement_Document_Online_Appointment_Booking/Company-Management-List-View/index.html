@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom Tailwind Config -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              'sans': ['Inter', 'system-ui', 'sans-serif'],
+            },
+            colors: {
+              primary: {
+                50: '#eff6ff',
+                500: '#3b82f6',
+                600: '#2563eb',
+                700: '#1d4ed8',
+              },
+              secondary: {
+                50: '#f8fafc',
+                500: '#64748b',
+                600: '#475569',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - Company Management List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-br from-slate-50 to-blue-50 min-h-screen font-sans">
+    <div class="max-w-7xl mx-auto p-6">
+        <header class="bg-white/80 backdrop-blur-md shadow-lg border-b border-gray-200">
+            <h1>Company Management</h1>
+            <div class="user-profile">
+                <span>[Lang]</span>
+                <span>Welcome, [Admin Name]</span>
+                <span>[Profile Icon]</span>
+            </div>
+        </header>
+
+        <section class="actions-toolbar">
+            <input type="text" placeholder="Search Companies...">
+        </section>
+
+        <section class="data-table-section">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Company Code</th>
+                        <th>Company Name</th>
+                        <th>Chain Name</th>
+                        <th>Country</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>MGRB-UAE</td>
+                        <td>Magrabi Retail Group</td>
+                        <td>Magrabi</td>
+                        <td>UAE</td>
+                        <td class="action-links">[Edit] [View]</td>
+                    </tr>
+                    <tr>
+                        <td>DRM-KSA</td>
+                        <td>Doctor M KSA</td>
+                        <td>Doctor M</td>
+                        <td>KSA</td>
+                        <td class="action-links">[Edit] [View]</td>
+                    </tr>
+                    <tr>
+                        <td>RVL-OM</td>
+                        <td>Rivoli EyeZone Oman</td>
+                        <td>Rivoli</td>
+                        <td>Oman</td>
+                        <td class="action-links">[Edit] [View]</td>
+                    </tr>
+                </tbody>
+            </table>
+            <div class="pagination">
+                <span>&lt; Previous</span>
+                <span>1</span>
+                <span>2</span>
+                <span>Next &gt;</span>
+            </div>
+        </section>
+    </div>
+</body>
+</html>

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom Tailwind Config -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              'sans': ['Inter', 'system-ui', 'sans-serif'],
+            },
+            colors: {
+              primary: {
+                50: '#eff6ff',
+                500: '#3b82f6',
+                600: '#2563eb',
+                700: '#1d4ed8',
+              },
+              secondary: {
+                50: '#f8fafc',
+                500: '#64748b',
+                600: '#475569',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-br from-slate-50 to-blue-50 min-h-screen font-sans">
+    <div class="max-w-7xl mx-auto p-6">
+        <header class="bg-white/80 backdrop-blur-md shadow-lg border-b border-gray-200">
+            <h1>Admin Dashboard</h1>
+            <div class="user-profile">
+                <span>[Lang]</span>
+                <span>Welcome, [Name]! Here's what's happening with your business.</span>
+                <span>[Profile Icon]</span>
+            </div>
+        </header>
+
+        <section class="filters-section">
+            <div class="filter-group">
+                <label for="dateRange">Date Range</label>
+                <input type="text" id="dateRange" value="Today">
+            </div>
+            <div class="filter-group">
+                <label for="companyFilter">Company</label>
+                <select id="companyFilter" multiple><option>All Companies</option></select>
+            </div>
+            <div class="filter-group">
+                <label for="countryFilter">Country</label>
+                <select id="countryFilter" multiple><option>All Countries</option></select>
+            </div>
+            <div class="filter-group">
+                <label for="storeFilter">Store</label>
+                <select id="storeFilter" multiple><option>All Stores</option></select>
+            </div>
+            <div class="filter-group">
+                <label for="statusFilter">Status</label>
+                <select id="statusFilter" multiple><option>All Statuses</option></select>
+            </div>
+            <div class="filter-actions">
+                <button class="bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-white font-medium px-6 py-3 rounded-lg shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-200">Apply Filter</button>
+                <button class="btn-secondary">Clear</button>
+            </div>
+        </section>
+
+        <section class="kpi-grid">
+            <div class="kpi-card">
+                <h2>Total Appointments</h2>
+                <p>1,234</p>
+            </div>
+            <div class="kpi-card">
+                <h2>Pending</h2>
+                <p>56</p>
+            </div>
+            <div class="kpi-card">
+                <h2>Cancelled</h2>
+                <p>12</p>
+            </div>
+            <div class="kpi-card">
+                <h2>No Show</h2>
+                <p>8</p>
+            </div>
+            <div class="kpi-card">
+                <h2>Revenue</h2>
+                <p>$ 15,600</p>
+            </div>
+            <div class="kpi-card">
+                <h2>Active Stores</h2>
+                <p>18/20</p>
+            </div>
+        </section>
+
+        <section class="charts-grid">
+            <div class="chart-container">
+                <h3>Appointment over time</h3>
+                <div class="image-placeholder"></div>
+            </div>
+            <div class="chart-container">
+                <h3>Appointments by services</h3>
+                <div class="image-placeholder"></div>
+            </div>
+        </section>
+
+        <section class="data-table-section">
+            <h2>Appointments List</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Customer</th>
+                        <th>Date</th>
+                        <th>Service</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>A123</td>
+                        <td>John Doe</td>
+                        <td>2023-10-27 10:00</td>
+                        <td>Eye Exam</td>
+                        <td>Completed</td>
+                        <td>[view]</td>
+                    </tr>
+                    <tr>
+                        <td>A124</td>
+                        <td>Jane Smith</td>
+                        <td>2023-10-27 11:00</td>
+                        <td>Contact Lens Fitting</td>
+                        <td>Pending</td>
+                        <td>[view]</td>
+                    </tr>
+                </tbody>
+            </table>
+            <div class="pagination">
+                <span>&lt; Previous</span>
+                <span>1</span>
+                <span>2</span>
+                <span>3</span>
+                <span>Next &gt;</span>
+            </div>
+        </section>
+    </div>
+</body>
+</html>

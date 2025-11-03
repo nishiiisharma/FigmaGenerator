@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom Tailwind Config -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              'sans': ['Inter', 'system-ui', 'sans-serif'],
+            },
+            colors: {
+              primary: {
+                50: '#eff6ff',
+                500: '#3b82f6',
+                600: '#2563eb',
+                700: '#1d4ed8',
+              },
+              secondary: {
+                50: '#f8fafc',
+                500: '#64748b',
+                600: '#475569',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - Reporting Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-br from-slate-50 to-blue-50 min-h-screen font-sans">
+    <div class="container">
+        <header class="module-header">
+            <h1>Reporting Dashboard</h1>
+            <button class="btn-primary">Export to CSV</button>
+        </header>
+
+        <div class="content-box filters">
+            <div class="filter-group">
+                <label for="report-type">Report Type:</label>
+                <select id="report-type">
+                    <option>Provider Booking Tracing</option>
+                    <option>% of On-time Completion</option>
+                    <option>Bookings Outside Configured Time</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <label for="date-range">Date Range:</label>
+                <input type="text" id="date-range" value="Last 30 Days">
+            </div>
+            <button class="btn-secondary">Generate Report</button>
+        </div>
+
+        <div class="content-box">
+            <h2>Provider Booking Tracing</h2>
+            <div class="chart-placeholder image-placeholder">
+                <span class="placeholder-text">Chart: Bookings per Provider</span>
+            </div>
+        </div>
+
+        <div class="content-box">
+            <h2>Detailed Data</h2>
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>Provider</th>
+                        <th>Bookings Allocated</th>
+                        <th>Services</th>
+                        <th>Regions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>HealthCare Solutions Inc.</td>
+                        <td>45</td>
+                        <td>Nursing, Personal Care</td>
+                        <td>VIC North</td>
+                    </tr>
+                    <tr>
+                        <td>CareFirst Group</td>
+                        <td>32</td>
+                        <td>Allied Health</td>
+                        <td>Sydney East</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</body>
+</html>

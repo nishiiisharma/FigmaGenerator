@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom Tailwind Config -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              'sans': ['Inter', 'system-ui', 'sans-serif'],
+            },
+            colors: {
+              primary: {
+                50: '#eff6ff',
+                500: '#3b82f6',
+                600: '#2563eb',
+                700: '#1d4ed8',
+              },
+              secondary: {
+                50: '#f8fafc',
+                500: '#64748b',
+                600: '#475569',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - Live Vehicle Tracking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-br from-slate-50 to-blue-50 min-h-screen font-sans">
+    <div class="max-w-7xl mx-auto p-6">
+        <header class="bg-white/80 backdrop-blur-md shadow-lg border-b border-gray-200">
+            <h1>Vehicle Tracking System</h1>
+            <div class="header-controls">
+                <span>[user] admin@corteva.com</span>
+                <select name="language" id="language">
+                    <option value="en">English</option>
+                    <option value="hi">Hindi</option>
+                </select>
+                <span>[logout]</span>
+            </div>
+        </header>
+
+        <div class="tracking-layout">
+            <aside class="sidebar">
+                <div class="sidebar-header">
+                    <h3>Vehicles (125/150 Online)</h3>
+                    <input type="text" placeholder="Search Vehicle/Driver...">
+                </div>
+                <ul class="vehicle-list">
+                    <li class="vehicle-item active">
+                        <span class="status-indicator online"></span>
+                        <div class="vehicle-info">
+                            <strong>MH-12-AB-1234</strong>
+                            <span>Driver: S. Kumar</span>
+                        </div>
+                        <span class="speed">65 km/h</span>
+                    </li>
+                    <li class="vehicle-item">
+                        <span class="status-indicator offline"></span>
+                        <div class="vehicle-info">
+                            <strong>GJ-05-CD-5678</strong>
+                            <span>Driver: A. Patel</span>
+                        </div>
+                        <span class="speed">Offline</span>
+                    </li>
+                    <li class="vehicle-item">
+                        <span class="status-indicator idle"></span>
+                        <div class="vehicle-info">
+                            <strong>KA-01-EF-9012</strong>
+                            <span>Driver: R. Singh</span>
+                        </div>
+                        <span class="speed">Idle</span>
+                    </li>
+                </ul>
+
+                <div class="sidebar-details card">
+                    <h4>Details for MH-12-AB-1234</h4>
+                    <p><strong>Driver:</strong> S. Kumar</p>
+                    <p><strong>Last Update:</strong> 5s ago</p>
+                    <p><strong>Location:</strong> NH 48, near Pune</p>
+                    <hr>
+                    <h4>Route History</h4>
+                    <div class="form-group">
+                        <label for="history-date">Select Date</label>
+                        <input type="text" id="history-date" value="31/10/2023">
+                    </div>
+                    <button class="bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-white font-medium px-6 py-3 rounded-lg shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-200">Show Route History</button>
+                </div>
+            </aside>
+            <main class="map-container">
+                <div class="image-placeholder full-height-map">
+                    <span>[Live Map View]</span>
+                </div>
+                <div class="map-controls">
+                    <span>[+]</span>
+                    <span>[-]</span>
+                    <span>[layers]</span>
+                </div>
+            </main>
+        </div>
+    </div>
+</body>
+</html>

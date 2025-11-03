@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom Tailwind Config -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              'sans': ['Inter', 'system-ui', 'sans-serif'],
+            },
+            colors: {
+              primary: {
+                50: '#eff6ff',
+                500: '#3b82f6',
+                600: '#2563eb',
+                700: '#1d4ed8',
+              },
+              secondary: {
+                50: '#f8fafc',
+                500: '#64748b',
+                600: '#475569',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - Care Partner - New Booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-br from-slate-50 to-blue-50 min-h-screen font-sans">
+    <div class="main-container">
+        <header class="bg-white/90 backdrop-blur-md rounded-xl shadow-lg p-6 mb-6 border border-gray-200">
+            <h1>Care Partner Portal</h1>
+            <nav>
+                <span>[user_icon] care.partner@directcare.com</span>
+            </nav>
+        </header>
+
+        <main class="content-area">
+            <div class="page-header">
+                <h2>Create New Service Booking</h2>
+            </div>
+            
+            <form class="booking-form">
+                <section class="bg-white/80 backdrop-blur-sm rounded-xl shadow-lg p-6 border border-gray-200">
+                    <h3>Step 1: Client Details</h3>
+                    <div class="form-group">
+                        <label for="client-name">Client Name</label>
+                        <input type="text" id="client-name" placeholder="Enter client's full name">
+                    </div>
+                    <div class="form-group">
+                        <label for="client-contact">Client Contact Info</label>
+                        <input type="text" id="client-contact" placeholder="Phone or Email">
+                    </div>
+                    <div class="form-group">
+                        <label for="client-address">Client Address (for QR Code & Geo-location)</label>
+                        <input type="text" id="client-address" placeholder="Full service address">
+                    </div>
+                </section>
+
+                <section class="bg-white/80 backdrop-blur-sm rounded-xl shadow-lg p-6 border border-gray-200">
+                    <h3>Step 2: Required Services</h3>
+                    <div id="service-items">
+                        <div class="service-item">
+                            <select>
+                                <option>Select Service Type</option>
+                                <option>Nursing</option>
+                                <option>Personal Care</option>
+                            </select>
+                            <select>
+                                <option>Select Service Region</option>
+                                <option>Sydney East</option>
+                                <option>VIC North</option>
+                            </select>
+                            <button type="button" class="btn-remove">[remove]</button>
+                        </div>
+                    </div>
+                    <button type="button" class="btn-secondary">Add Another Service</button>
+                </section>
+                
+                <section class="form-section submission-area">
+                    <h3>Step 3: Confirm and Schedule</h3>
+                    <p>A unique Purchase Order (PO) and Client QR Code will be generated upon submission.</p>
+                    <div class="form-actions">
+                        <button type="submit" class="btn-primary">Create Booking & Generate PO</button>
+                        <button type="button" class="btn-secondary">Save as Draft</button>
+                    </div>
+                </section>
+            </form>
+        </main>
+    </div>
+</body>
+</html>

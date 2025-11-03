@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom Tailwind Config -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              'sans': ['Inter', 'system-ui', 'sans-serif'],
+            },
+            colors: {
+              primary: {
+                50: '#eff6ff',
+                500: '#3b82f6',
+                600: '#2563eb',
+                700: '#1d4ed8',
+              },
+              secondary: {
+                50: '#f8fafc',
+                500: '#64748b',
+                600: '#475569',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - Incident Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-br from-slate-50 to-blue-50 min-h-screen font-sans">
+    <div class="container">
+        <div class="bg-white/90 backdrop-blur-md rounded-xl shadow-lg p-6 mb-6 border border-gray-200">
+            <h1>Incident Management</h1>
+            <button class="bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-white font-medium px-6 py-3 rounded-lg shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-200">Log New Incident</button>
+        </div>
+        <div class="filters">
+            <input type="date">
+            <select><option>Filter by Incident Type</option></select>
+            <select><option>Filter by Status (Open)</option></select>
+            <input type="text" placeholder="Search by Vehicle...">
+        </div>
+        <table>
+            <thead>
+                <tr>
+                    <th>Incident ID</th>
+                    <th>Date</th>
+                    <th>Vehicle</th>
+                    <th>Driver</th>
+                    <th>Incident Type</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>INC-00123</td>
+                    <td>2024-01-29</td>
+                    <td>DXB-12345</td>
+                    <td>Jane Smith</td>
+                    <td>Minor Collision</td>
+                    <td>Under Review</td>
+                    <td><a href="#" class="link">View Details</a></td>
+                </tr>
+                <tr>
+                    <td>INC-00122</td>
+                    <td>2024-01-25</td>
+                    <td>AUH-54321</td>
+                    <td>Mike Johnson</td>
+                    <td>Traffic Violation</td>
+                    <td>Closed</td>
+                    <td><a href="#" class="link">View Details</a></td>
+                </tr>
+            </tbody>
+        </table>
+        <div class="pagination">
+            <span>&lt; Previous</span>
+            <span>1</span>
+            <span>Next &gt;</span>
+        </div>
+    </div>
+</body>
+</html>

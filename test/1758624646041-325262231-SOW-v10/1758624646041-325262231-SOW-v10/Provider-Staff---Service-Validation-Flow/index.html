@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom Tailwind Config -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              'sans': ['Inter', 'system-ui', 'sans-serif'],
+            },
+            colors: {
+              primary: {
+                50: '#eff6ff',
+                500: '#3b82f6',
+                600: '#2563eb',
+                700: '#1d4ed8',
+              },
+              secondary: {
+                50: '#f8fafc',
+                500: '#64748b',
+                600: '#475569',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - Staff - Service Validation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-br from-slate-50 to-blue-50 min-h-screen font-sans">
+    <div class="mobile-container">
+        <header class="mobile-header">
+             <h3>Service Validation</h3>
+        </header>
+
+        <!-- Step 1: Scan Client QR -->
+        <main class="mobile-content active-step" id="step1">
+            <h4>Step 1: Check-in at Client Location</h4>
+            <p>Please scan the QR code located at the client's residence to begin.</p>
+            <div class="qr-placeholder">
+                [QR_SCAN_ICON]
+            </div>
+            <button class="btn-primary btn-full">Scan Client QR Code</button>
+        </main>
+        
+        <!-- Step 2: Geo-location check -->
+        <main class="mobile-content" id="step2">
+             <h4>Step 2: Location Verification</h4>
+             <div class="map-placeholder image-placeholder"></div>
+             <p><strong>Status:</strong> Location Matched Successfully.</p>
+             <button class="btn-primary btn-full">Continue</button>
+        </main>
+
+        <!-- Step 3: Upload Booking QR -->
+        <main class="mobile-content" id="step3">
+            <h4>Step 3: Upload Booking Details</h4>
+            <p>Upload the booking-specific QR code you received via email or SMS.</p>
+            <button class="btn-primary btn-full">Upload Booking QR</button>
+        </main>
+
+        <!-- Step 4: Upload ID -->
+        <main class="mobile-content" id="step4">
+            <h4>Step 4: Identity Verification</h4>
+            <p>Please upload a valid identity proof to confirm you are the assigned staff member.</p>
+            <button class="btn-primary btn-full">Upload Identity Proof</button>
+        </main>
+
+        <!-- Step 5: Complete -->
+        <main class="mobile-content" id="step5">
+            <h4>Validation Complete!</h4>
+            <p>Your check-in has been successfully recorded. Thank you.</p>
+            <p><strong>Booking ID:</strong> BK-2025-08-002</p>
+            <p><strong>Timestamp:</strong> 29 Aug 2025, 09:02 AM</p>
+        </main>
+    </div>
+</body>
+</html>

@@ -1,0 +1,24 @@
+{
+  "name": "flowise-wireframe-zipper",
+  "version": "1.1.0",
+  "private": true,
+  "description": "CLI to call Flowise chatflow, parse HTML/CSS/JS, and export modules into a zip",
+  "main": "generate.js",
+  "scripts": {
+    "wizard": "node generate.js --input ./document --out output --mode wizard --shallow",
+    "flowise": "node generate.js --input ./document --out output --mode flowise --shallow",
+    "parse": "node generate.js --input ./document --out output --mode parse-only --shallow",
+    "zip": "node generate.js --input . --out output --mode zip-only --zip dist.zip",
+    "generate": "npm run wizard",
+    "clean": "node -e \"require('fs').rmSync('output', { recursive: true, force: true }); require('fs').rmSync('dist.zip', { force: true });\""
+  },
+  "dependencies": {
+    "adm-zip": "^0.5.14",
+    "axios": "^1.7.7",
+    "dotenv": "^16.4.5",
+    "fast-glob": "^3.3.2",
+    "mammoth": "^1.6.0",
+    "pdf-parse": "^1.1.1",
+    "yargs": "^17.7.2"
+  }
+}

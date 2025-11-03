@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - Admin User Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard-layout">
+        <aside class="sidebar">
+            <div class="logo">Admin Panel</div>
+            <nav class="sidebar-nav">
+                <a href="#">[ ] Dashboard</a>
+                <a href="#">[ ] Packages</a>
+                <a href="#">[ ] Bookings</a>
+                <a href="#" class="active">[ ] Users</a>
+                <a href="#">[ ] Reports</a>
+            </nav>
+            <div class="sidebar-footer">
+                <a href="#">[ ] Logout</a>
+            </div>
+        </aside>
+        <div class="main-content">
+            <header class="main-header">
+                <h1>Manage Users</h1>
+                <button class="btn">[+] Add New User</button>
+            </header>
+            <main>
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Name</th>
+                                <th>Email</th>
+                                <th>Role</th>
+                                <th>Date Joined</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Jane Doe</td>
+                                <td>jane.d@example.com</td>
+                                <td>Customer</td>
+                                <td>2024-05-20</td>
+                                <td><a href="#">Edit</a> | <a href="#">Deactivate</a></td>
+                            </tr>
+                            <tr>
+                                <td>John Smith</td>
+                                <td>john.s@example.com</td>
+                                <td>Customer</td>
+                                <td>2024-06-01</td>
+                                <td><a href="#">Edit</a> | <a href="#">Deactivate</a></td>
+                            </tr>
+                             <tr>
+                                <td>Alice Johnson</td>
+                                <td>alice.j@agent.com</td>
+                                <td>Travel Agent</td>
+                                <td>2023-11-15</td>
+                                <td><a href="#">Edit</a> | <a href="#">Deactivate</a></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </main>
+        </div>
+    </div>
+</body>
+</html>

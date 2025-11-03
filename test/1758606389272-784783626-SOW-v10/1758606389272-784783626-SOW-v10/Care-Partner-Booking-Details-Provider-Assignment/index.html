@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom Tailwind Config -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              'sans': ['Inter', 'system-ui', 'sans-serif'],
+            },
+            colors: {
+              primary: {
+                50: '#eff6ff',
+                500: '#3b82f6',
+                600: '#2563eb',
+                700: '#1d4ed8',
+              },
+              secondary: {
+                50: '#f8fafc',
+                500: '#64748b',
+                600: '#475569',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - Booking Details</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-br from-slate-50 to-blue-50 min-h-screen font-sans">
+    <div class="container">
+        <header class="module-header">
+            <h1>Booking Details - ID: BK-1024</h1>
+            <span class="status-badge">Status: Awaiting Assignment</span>
+        </header>
+
+        <div class="content-box">
+            <h2>Booking Summary</h2>
+            <p><strong>Client:</strong> Alice Williams</p>
+            <p><strong>Service:</strong> Personal Care</p>
+            <p><strong>Date:</strong> 2025-09-15 at 10:00 AM</p>
+            <p><strong>Purchase Order:</strong> PO-98765</p>
+        </div>
+
+        <div class="content-box qr-section">
+             <h2>Client QR Code</h2>
+             <div class="qr-placeholder-wrapper">
+                <div class="image-placeholder qr-placeholder"></div>
+             </div>
+             <button class="btn-secondary">Download QR Code</button>
+        </div>
+
+        <div class="content-box">
+            <h2>Provider Assignment</h2>
+            <div class="assignment-section">
+                <h3>System Suggested Providers</h3>
+                <ul class="provider-list">
+                    <li>HealthCare Solutions Inc. (Compliant, Available) <button class="btn-small">Assign</button></li>
+                    <li>CareFirst Group (Compliant, Available) <button class="btn-small">Assign</button></li>
+                </ul>
+            </div>
+            <div class="assignment-section">
+                <h3>Manual Assignment</h3>
+                <div class="form-group">
+                    <label for="provider-search">Search for a provider</label>
+                    <input type="text" id="provider-search" placeholder="Type provider name...">
+                </div>
+                <button class="btn-primary">Assign Manually</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

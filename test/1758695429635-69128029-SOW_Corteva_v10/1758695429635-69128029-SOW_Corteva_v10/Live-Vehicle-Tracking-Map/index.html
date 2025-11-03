@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom Tailwind Config -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              'sans': ['Inter', 'system-ui', 'sans-serif'],
+            },
+            colors: {
+              primary: {
+                50: '#eff6ff',
+                500: '#3b82f6',
+                600: '#2563eb',
+                700: '#1d4ed8',
+              },
+              secondary: {
+                50: '#f8fafc',
+                500: '#64748b',
+                600: '#475569',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - Live Vehicle Tracking Map</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-br from-slate-50 to-blue-50 min-h-screen font-sans">
+    <div class="wireframe-container full-height">
+        <header class="bg-white/90 backdrop-blur-md rounded-xl shadow-lg p-6 mb-6 border border-gray-200">
+            <h1>Live Vehicle Tracking</h1>
+            <div class="user-info">[user] Jane Smith [logout]</div>
+        </header>
+        <div class="main-layout">
+            <aside class="sidebar">
+                <div class="sidebar-header">
+                    <input type="text" placeholder="Search Vehicle/Driver...">
+                </div>
+                <ul class="vehicle-list">
+                    <li class="vehicle-item active">
+                        <div class="vehicle-name">MH-12-AB-1234</div>
+                        <div class="driver-name">Peter Jones</div>
+                        <div class="status moving">Moving - 65 km/h</div>
+                    </li>
+                    <li class="vehicle-item">
+                        <div class="vehicle-name">GJ-05-CD-5678</div>
+                        <div class="driver-name">Susan Williams</div>
+                        <div class="status stopped">Stopped - 15 mins</div>
+                    </li>
+                    <li class="vehicle-item">
+                        <div class="vehicle-name">TN-01-EF-9101</div>
+                        <div class="driver-name">Raj Patel</div>
+                        <div class="status offline">Offline - 2 hours ago</div>
+                    </li>
+                </ul>
+            </aside>
+            <main class="main-content">
+                <div class="map-placeholder">
+                    <span>LIVE MAP AREA</span>
+                </div>
+            </main>
+        </div>
+    </div>
+</body>
+</html>

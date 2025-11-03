@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom Tailwind Config -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              'sans': ['Inter', 'system-ui', 'sans-serif'],
+            },
+            colors: {
+              primary: {
+                50: '#eff6ff',
+                500: '#3b82f6',
+                600: '#2563eb',
+                700: '#1d4ed8',
+              },
+              secondary: {
+                50: '#f8fafc',
+                500: '#64748b',
+                600: '#475569',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - Admin - Provider Onboarding Review</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-br from-slate-50 to-blue-50 min-h-screen font-sans">
+    <div class="main-container">
+        <header class="bg-white/90 backdrop-blur-md rounded-xl shadow-lg p-6 mb-6 border border-gray-200">
+            <h1>Admin Portal</h1>
+            <nav>
+                <span>[user_icon] admin@directcare.com</span>
+            </nav>
+        </header>
+
+        <main class="content-area">
+            <div class="page-header">
+                <h2>Review Onboarding: Elite Nursing Services</h2>
+                <div class="form-actions">
+                     <button class="btn-primary">Approve Provider</button>
+                     <button class="btn-secondary">Request Resubmission</button>
+                     <button class="btn-danger">Reject Provider</button>
+                </div>
+            </div>
+
+            <div class="grid-container">
+                <div class="grid-item">
+                    <h3>Company Details</h3>
+                    <p><strong>Company Name:</strong> Elite Nursing Services</p>
+                    <p><strong>Contact Person:</strong> Jane Smith</p>
+                    <p><strong>Email:</strong> jane.s@elitenursing.com</p>
+                    <p><strong>Phone:</strong> 0400 123 456</p>
+                </div>
+                <div class="grid-item">
+                    <h3>Services & Regions</h3>
+                    <p><strong>Services Offered:</strong> Nursing, Personal Care</p>
+                    <p><strong>Service Regions:</strong> Sydney East, VIC North</p>
+                </div>
+            </div>
+            
+            <div class="documents-container">
+                <h3>Submitted Documents for Verification</h3>
+                <div class="document-list">
+                    <div class="document-item">
+                        <span class="doc-name">[pdf] Business License</span>
+                        <span class="doc-expiry">Expires: 12 Jun 2026</span>
+                        <a href="#">View Document</a>
+                    </div>
+                    <div class="document-item">
+                        <span class="doc-name">[pdf] Public Liability Insurance</span>
+                        <span class="doc-expiry">Expires: 30 Nov 2025</span>
+                        <a href="#">View Document</a>
+                    </div>
+                    <div class="document-item">
+                        <span class="doc-name">[pdf] Workers Comp Certificate</span>
+                        <span class="doc-expiry">Expires: 01 Oct 2025</span>
+                        <a href="#">View Document</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="audit-trail">
+                <h3>Audit Trail</h3>
+                <ul>
+                    <li><strong>28 Aug 2025, 10:05 AM:</strong> Provider submitted onboarding form.</li>
+                    <li><strong>28 Aug 2025, 09:30 AM:</strong> Admin (admin@dca.com) sent invitation.</li>
+                </ul>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

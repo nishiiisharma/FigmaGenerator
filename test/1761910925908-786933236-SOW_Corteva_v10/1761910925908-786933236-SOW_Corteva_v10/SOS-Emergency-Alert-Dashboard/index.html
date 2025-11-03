@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom Tailwind Config -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              'sans': ['Inter', 'system-ui', 'sans-serif'],
+            },
+            colors: {
+              primary: {
+                50: '#eff6ff',
+                500: '#3b82f6',
+                600: '#2563eb',
+                700: '#1d4ed8',
+              },
+              secondary: {
+                50: '#f8fafc',
+                500: '#64748b',
+                600: '#475569',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - SOS Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-br from-slate-50 to-blue-50 min-h-screen font-sans">
+    <div class="max-w-7xl mx-auto p-6">
+        <header class="bg-white/80 backdrop-blur-md shadow-lg border-b border-gray-200">
+            <h1>Vehicle Tracking System</h1>
+            <div class="header-controls">
+                <span>[user] admin@corteva.com</span>
+                <select name="language" id="language">
+                    <option value="en">English</option>
+                    <option value="hi">Hindi</option>
+                </select>
+                <span>[logout]</span>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <div class="page-header">
+                <h2>SOS & Emergency Response</h2>
+            </div>
+            
+            <div class="card sos-alert-active">
+                <h3>[!] ACTIVE SOS ALERT</h3>
+                <div class="sos-details-layout">
+                    <div class="sos-info">
+                        <p><strong>Vehicle:</strong> MH-12-AB-1234</p>
+                        <p><strong>Driver:</strong> S. Kumar</p>
+                        <p><strong>Time:</strong> 31/10/2023 11:45 AM</p>
+                        <p><strong>Last Known Location:</strong> Near Lonavala, Mumbai-Pune Expressway</p>
+                        <div class="sos-actions">
+                            <button class="btn btn-primary">Acknowledge Alert</button>
+                            <button class="bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-white font-medium px-6 py-3 rounded-lg shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-200">Dispatch Help</button>
+                            <button class="bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-white font-medium px-6 py-3 rounded-lg shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-200">Resolve</button>
+                        </div>
+                    </div>
+                    <div class="sos-map">
+                        <div class="image-placeholder">
+                            <span>[Map showing last known location]</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3>Past Emergency Events Log</h3>
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Timestamp</th>
+                            <th>Vehicle</th>
+                            <th>Driver</th>
+                            <th>Status</th>
+                            <th>Resolved By</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>25/10/2023 03:20 PM</td>
+                            <td>KA-01-EF-9012</td>
+                            <td>R. Singh</td>
+                            <td>Resolved</td>
+                            <td>manager.south@corteva.com</td>
+                        </tr>
+                         <tr>
+                            <td>15/09/2023 08:10 AM</td>
+                            <td>GJ-05-CD-5678</td>
+                            <td>A. Patel</td>
+                            <td>Resolved</td>
+                            <td>admin@corteva.com</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

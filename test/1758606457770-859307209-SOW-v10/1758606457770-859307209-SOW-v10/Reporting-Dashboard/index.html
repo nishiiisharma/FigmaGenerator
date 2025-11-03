@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom Tailwind Config -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              'sans': ['Inter', 'system-ui', 'sans-serif'],
+            },
+            colors: {
+              primary: {
+                50: '#eff6ff',
+                500: '#3b82f6',
+                600: '#2563eb',
+                700: '#1d4ed8',
+              },
+              secondary: {
+                50: '#f8fafc',
+                500: '#64748b',
+                600: '#475569',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - Reporting Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-br from-slate-50 to-blue-50 min-h-screen font-sans">
+    <div class="max-w-7xl mx-auto p-6">
+        <header class="bg-white/90 backdrop-blur-md rounded-xl shadow-lg p-6 mb-6 border border-gray-200">
+            <h1>Reporting Dashboard</h1>
+            <div class="header-actions">
+                <button class="bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-white font-medium px-6 py-3 rounded-lg shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-200">Export All to CSV</button>
+            </div>
+        </header>
+
+        <main>
+            <section class="filters card">
+                <h3>Filters</h3>
+                <div class="filter-controls">
+                    <div class="form-group">
+                        <label>Date Range</label>
+                        <input type="text" placeholder="Start Date - End Date">
+                    </div>
+                    <div class="form-group">
+                        <label>Provider</label>
+                        <select><option>All Providers</option></select>
+                    </div>
+                    <div class="form-group">
+                        <label>Region</label>
+                        <select><option>All Regions</option></select>
+                    </div>
+                    <div class="form-group">
+                        <label>Service Type</label>
+                        <select><option>All Services</option></select>
+                    </div>
+                    <button class="bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-white font-medium px-6 py-3 rounded-lg shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-200">Apply Filters</button>
+                </div>
+            </section>
+            
+            <section class="reports-grid">
+                <div class="report-widget card">
+                    <h3>Provider Booking Tracing</h3>
+                    <div class="chart-placeholder">[Bar Chart: Bookings per Provider]</div>
+                </div>
+                <div class="report-widget card">
+                    <h3>% On-time Completion</h3>
+                    <div class="chart-placeholder">[Pie Chart: On-time vs. Late]</div>
+                </div>
+                <div class="report-widget card">
+                    <h3>Booking Completion Outside Configured Time</h3>
+                    <table class="table-container">
+                        <thead><tr><th>Booking ID</th><th>Provider</th><th>Time Diff.</th></tr></thead>
+                        <tbody><tr><td>PO-001</td><td>Provider A</td><td>+15 min</td></tr></tbody>
+                    </table>
+                </div>
+                <div class="report-widget card">
+                    <h3>Distance from Scheduled Location</h3>
+                     <table class="table-container">
+                        <thead><tr><th>Booking ID</th><th>Provider</th><th>Distance</th></tr></thead>
+                        <tbody><tr><td>PO-002</td><td>Provider B</td><td>1.2 km</td></tr></tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+    </div>
+</body>
+</html>

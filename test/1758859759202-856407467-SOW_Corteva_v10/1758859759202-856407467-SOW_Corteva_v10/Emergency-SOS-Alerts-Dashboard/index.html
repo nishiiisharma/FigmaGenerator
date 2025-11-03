@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom Tailwind Config -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              'sans': ['Inter', 'system-ui', 'sans-serif'],
+            },
+            colors: {
+              primary: {
+                50: '#eff6ff',
+                500: '#3b82f6',
+                600: '#2563eb',
+                700: '#1d4ed8',
+              },
+              secondary: {
+                50: '#f8fafc',
+                500: '#64748b',
+                600: '#475569',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - Emergency SOS Alerts Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-br from-slate-50 to-blue-50 min-h-screen font-sans">
+    <div class="container">
+        <header class="page-header">
+            <h1>Emergency SOS Alerts</h1>
+        </header>
+
+        <section class="active-sos-section">
+            <h2>[!] Active SOS Alerts (1)</h2>
+            <div class="sos-card">
+                <div class="sos-details">
+                    <h3>Vehicle: MH-12-AB-1234</h3>
+                    <p><strong>Driver:</strong> John Doe</p>
+                    <p><strong>Time:</strong> 2025-08-29 11:05 AM (2 mins ago)</p>
+                    <p><strong>Last Location:</strong> Near Zionsville Rd, Indianapolis</p>
+                </div>
+                <div class="sos-actions">
+                    <button class="btn-primary">View on Map</button>
+                    <button class="btn-secondary">Acknowledge & Resolve</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="resolved-history-section">
+            <h2>Resolved SOS History</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Date & Time</th>
+                        <th>Vehicle</th>
+                        <th>Driver</th>
+                        <th>Resolved By</th>
+                        <th>Resolution Notes</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>2025-08-25 18:20</td>
+                        <td>GJ-05-CD-5678</td>
+                        <td>Jane Smith</td>
+                        <td>Admin User</td>
+                        <td>False alarm, driver pressed by mistake.</td>
+                    </tr>
+                    <tr>
+                        <td>2025-08-22 09:45</td>
+                        <td>DL-01-EF-9101</td>
+                        <td>Raj Patel</td>
+                        <td>Admin User</td>
+                        <td>Minor breakdown, assistance sent.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </div>
+</body>
+</html>

@@ -1,0 +1,25 @@
+/* CSS for Wireframe: Member - My Account */
+/* --- General Wireframe Styles --- */
+body { font-family: Arial, Helvetica, sans-serif; background-color: #FFFFFF; color: #333; margin: 0; padding: 0; }
+h1, h2 { font-weight: bold; margin-top: 0; }
+a { color: #333; }
+a:hover { text-decoration: underline; }
+
+/* --- General Component Styles --- */
+.btn { padding: 10px 15px; background-color: #666666; color: #FFFFFF; border: none; font-size: 14px; cursor: pointer; }
+.btn:disabled { background-color: #CCCCCC; cursor: default; }
+.data-table { width: 100%; border-collapse: collapse; background-color: #FFFFFF; }
+.data-table th, .data-table td { border: 1px solid #CCCCCC; padding: 10px; text-align: left; }
+.data-table th { background-color: #F5F5F5; font-weight: bold; }
+
+/* --- Layout Styles --- */
+.main-header { background-color: #F5F5F5; border-bottom: 1px solid #CCCCCC; padding: 15px 20px; display: flex; justify-content: space-between; align-items: center; }
+.main-header .logo { font-size: 24px; font-weight: bold; }
+.main-content { max-width: 900px; margin: auto; padding: 30px; }
+
+/* --- Module-Specific Styles --- */
+.module-section { padding: 20px; border: 1px solid #CCCCCC; background-color: #F5F5F5; margin-bottom: 30px; }
+.module-section h2 { margin-bottom: 20px; }
+.module-section p { margin: 0 0 8px 0; }
+.fines-box { display: flex; justify-content: space-between; align-items: center; }
+.fines-box p { margin: 0; font-size: 18px; }

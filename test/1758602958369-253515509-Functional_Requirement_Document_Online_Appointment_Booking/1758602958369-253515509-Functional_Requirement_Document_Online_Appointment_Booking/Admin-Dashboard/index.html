@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom Tailwind Config -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              'sans': ['Inter', 'system-ui', 'sans-serif'],
+            },
+            colors: {
+              primary: {
+                50: '#eff6ff',
+                500: '#3b82f6',
+                600: '#2563eb',
+                700: '#1d4ed8',
+              },
+              secondary: {
+                50: '#f8fafc',
+                500: '#64748b',
+                600: '#475569',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-br from-slate-50 to-blue-50 min-h-screen font-sans">
+    <div class="app-layout">
+        <aside class="sidebar">
+            <h2 class="sidebar-header">OABS</h2>
+            <nav class="sidebar-nav">
+                <a href="#" class="nav-item active">Dashboard</a>
+                <a href="#" class="nav-item">Appointments</a>
+                <a href="#" class="nav-item">Employee Management</a>
+                <a href="#" class="nav-item">Company Management</a>
+                <a href="#" class="nav-item">Store Management</a>
+                <a href="#" class="nav-item">Room Management</a>
+                <a href="#" class="nav-item">Service Management</a>
+                <a href="#" class="nav-item">Role Management</a>
+                <a href="#" class="nav-item">Permission Management</a>
+            </nav>
+        </aside>
+        <main class="main-content">
+            <header class="bg-white/80 backdrop-blur-md shadow-lg border-b border-gray-200">
+                <h1>Dashboard</h1>
+                <div class="header-actions">
+                    <div class="language-selector">Language [EN]</div>
+                    <div class="user-profile">User Name [v]</div>
+                </div>
+            </header>
+
+            <div class="container">
+                <p>Welcome [Name]! Here's what's happening with your business.</p>
+                
+                <div class="filters-container">
+                    <div class="form-group">
+                        <label for="dateRange">Date Range</label>
+                        <input type="text" id="dateRange" value="Today">
+                    </div>
+                    <div class="form-group">
+                        <label for="companyFilter">Company</label>
+                        <select id="companyFilter" multiple><option>Company A</option></select>
+                    </div>
+                    <div class="form-group">
+                        <label for="countryFilter">Country</label>
+                        <select id="countryFilter" multiple><option>UAE</option></select>
+                    </div>
+                    <div class="form-group">
+                        <label for="storeFilter">Store</label>
+                        <select id="storeFilter" multiple><option>Store 1</option></select>
+                    </div>
+                    <div class="form-group">
+                        <label for="statusFilter">Status</label>
+                        <select id="statusFilter" multiple><option>Pending</option></select>
+                    </div>
+                    <div class="filter-buttons">
+                        <button class="bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-white font-medium px-6 py-3 rounded-lg shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-200">Apply Filter</button>
+                        <button class="btn-secondary">Clear</button>
+                    </div>
+                </div>
+
+                <div class="kpi-grid">
+                    <div class="kpi-card"><h3>Total Appointments</h3><p class="kpi-value">1,234</p></div>
+                    <div class="kpi-card"><h3>Pending</h3><p class="kpi-value">56</p></div>
+                    <div class="kpi-card"><h3>Cancelled</h3><p class="kpi-value">12</p></div>
+                    <div class="kpi-card"><h3>No Show</h3><p class="kpi-value">8</p></div>
+                    <div class="kpi-card"><h3>Revenue</h3><p class="kpi-value">$50,000</p></div>
+                    <div class="kpi-card"><h3>Active Stores</h3><p class="kpi-value">18/20</p></div>
+                </div>
+
+                <div class="charts-grid">
+                    <div class="chart-container">
+                        <h3>Appointment over time</h3>
+                        <div class="image-placeholder"></div>
+                    </div>
+                    <div class="chart-container">
+                        <h3>Appointments by services</h3>
+                        <div class="image-placeholder"></div>
+                    </div>
+                </div>
+
+                <div class="table-container">
+                    <h3>Recent Appointments</h3>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Customer</th>
+                                <th>Date</th>
+                                <th>Service</th>
+                                <th>Status</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>#001</td>
+                                <td>John Doe</td>
+                                <td>2023-10-27 10:00 AM</td>
+                                <td>Eye Test</td>
+                                <td>Completed</td>
+                                <td><a href="#">[view]</a></td>
+                            </tr>
+                            <tr>
+                                <td>#002</td>
+                                <td>Jane Smith</td>
+                                <td>2023-10-27 11:00 AM</td>
+                                <td>Consultation</td>
+                                <td>Pending</td>
+                                <td><a href="#">[view]</a></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <div class="pagination">
+                        <a href="#">Previous</a>
+                        <span>Page 1 of 10</span>
+                        <a href="#">Next</a>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

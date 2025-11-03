@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom Tailwind Config -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              'sans': ['Inter', 'system-ui', 'sans-serif'],
+            },
+            colors: {
+              primary: {
+                50: '#eff6ff',
+                500: '#3b82f6',
+                600: '#2563eb',
+                700: '#1d4ed8',
+              },
+              secondary: {
+                50: '#f8fafc',
+                500: '#64748b',
+                600: '#475569',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - User - Profile Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-br from-slate-50 to-blue-50 min-h-screen font-sans">
+    <div class="mobile-container">
+        <header class="bg-white/90 backdrop-blur-md rounded-xl shadow-lg p-6 mb-6 border border-gray-200">
+            <span class="header-back">[back]</span>
+            <h1>Profile & Settings</h1>
+        </header>
+
+        <main class="main-content">
+            <div class="profile-header">
+                <div class="image-placeholder"></div>
+                <h2>John Doe</h2>
+                <p>john.doe@email.com</p>
+            </div>
+            
+            <form>
+                <div class="form-group">
+                    <label for="full-name">Full Name</label>
+                    <input type="text" id="full-name" class="input-field" value="John Doe">
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="text" id="phone" class="input-field" value="+1234567890">
+                </div>
+                
+                <hr class="divider">
+
+                <h3>Linked Bank Account</h3>
+                <div class="bank-account-info">
+                    <p><strong>Bank Name:</strong> First National Bank</p>
+                    <p><strong>Account Number:</strong> ********1234</p>
+                    <button class="button button-secondary">Update Account</button>
+                </div>
+                
+                <hr class="divider">
+
+                <button class="button button-primary">Save Changes</button>
+                <a href="#" class="form-link">Logout</a>
+            </form>
+        </main>
+    </div>
+</body>
+</html>

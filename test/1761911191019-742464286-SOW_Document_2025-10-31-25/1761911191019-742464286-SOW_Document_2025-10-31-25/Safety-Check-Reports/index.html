@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom Tailwind Config -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              'sans': ['Inter', 'system-ui', 'sans-serif'],
+            },
+            colors: {
+              primary: {
+                50: '#eff6ff',
+                500: '#3b82f6',
+                600: '#2563eb',
+                700: '#1d4ed8',
+              },
+              secondary: {
+                50: '#f8fafc',
+                500: '#64748b',
+                600: '#475569',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - Safety Check Reports</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-br from-slate-50 to-blue-50 min-h-screen font-sans">
+    <div class="container">
+        <h1>Vehicle Safety Check Reports</h1>
+        <div class="filters">
+            <input type="date">
+            <select>
+                <option>All Vehicles</option>
+            </select>
+            <select>
+                <option>Status: All</option>
+                <option>Status: Passed</option>
+                <option>Status: Failed</option>
+            </select>
+            <button class="bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-white font-medium px-6 py-3 rounded-lg shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-200">Filter</button>
+        </div>
+        <table>
+            <thead>
+                <tr>
+                    <th>Date/Time</th>
+                    <th>Vehicle</th>
+                    <th>Driver</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>2024-01-31 08:05 AM</td>
+                    <td>DXB-12345</td>
+                    <td>Jane Smith</td>
+                    <td>Passed</td>
+                    <td><a href="#" class="link">View Report</a></td>
+                </tr>
+                <tr>
+                    <td>2024-01-31 08:02 AM</td>
+                    <td>AUH-54321</td>
+                    <td>Mike Johnson</td>
+                    <td>Failed</td>
+                    <td><a href="#" class="link">View Report</a></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</body>
+</html>

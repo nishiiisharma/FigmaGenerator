@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom Tailwind Config -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              'sans': ['Inter', 'system-ui', 'sans-serif'],
+            },
+            colors: {
+              primary: {
+                50: '#eff6ff',
+                500: '#3b82f6',
+                600: '#2563eb',
+                700: '#1d4ed8',
+              },
+              secondary: {
+                50: '#f8fafc',
+                500: '#64748b',
+                600: '#475569',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - Create Booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-br from-slate-50 to-blue-50 min-h-screen font-sans">
+    <div class="max-w-7xl mx-auto p-6">
+        <header class="bg-white/90 backdrop-blur-md rounded-xl shadow-lg p-6 mb-6 border border-gray-200">
+            <h1>Create New Service Booking</h1>
+        </header>
+
+        <main>
+            <form class="flex-container">
+                <div class="flex-item-main">
+                    <section class="card">
+                        <h2>Client Details</h2>
+                        <div class="form-group">
+                            <label for="client-name">Client Name</label>
+                            <input type="text" id="client-name" placeholder="Search for existing or add new client...">
+                        </div>
+                        <div class="form-group">
+                            <label for="client-address">Client Address</label>
+                            <textarea id="client-address" rows="3"></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label for="client-contact">Client Contact Info</label>
+                            <input type="text" id="client-contact">
+                        </div>
+                    </section>
+
+                    <section class="card">
+                        <h2>Service Details</h2>
+                        <div class="form-group">
+                            <label for="service-type">Service Type</label>
+                            <select id="service-type">
+                                <option>-- Select Service --</option>
+                                <option>Nursing</option>
+                                <option>Personal Care</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="service-region">Service Region</label>
+                            <select id="service-region">
+                                <option>-- Select Region --</option>
+                                <option>Sydney East</option>
+                                <option>VIC North</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="service-date">Scheduled Date & Time</label>
+                            <input type="text" id="service-date" placeholder="DD/MM/YYYY HH:MM">
+                        </div>
+                         <button type="button" class="btn btn-secondary">Add Another Service</button>
+                    </section>
+                </div>
+
+                <div class="flex-item-sidebar">
+                    <section class="card">
+                        <h2>Provider Assignment</h2>
+                        <div class="provider-suggestion">
+                            <h3>Suggested Providers</h3>
+                            <ul>
+                                <li>Care Solutions Inc. (Best Fit) <button class="btn-sm">Assign</button></li>
+                                <li>Health First Pty Ltd <button class="btn-sm">Assign</button></li>
+                            </ul>
+                        </div>
+                        <div class="form-group">
+                            <label for="manual-assign">Manually Assign Provider</label>
+                            <select id="manual-assign">
+                                <option>-- Select a Provider --</option>
+                                <option>Care Solutions Inc.</option>
+                                <option>Health First Pty Ltd</option>
+                                <option>Community Helpers</option>
+                            </select>
+                        </div>
+                    </section>
+                    <section class="card">
+                        <h3>Generated QR Code</h3>
+                        <div class="image-placeholder">Client QR</div>
+                        <a href="#">Download QR Code</a>
+                    </section>
+                </div>
+            </form>
+            <div class="form-actions">
+                <button type="submit" class="bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-white font-medium px-6 py-3 rounded-lg shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-200">Create Booking & Generate PO</button>
+                <button type="button" class="btn btn-secondary">Cancel</button>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

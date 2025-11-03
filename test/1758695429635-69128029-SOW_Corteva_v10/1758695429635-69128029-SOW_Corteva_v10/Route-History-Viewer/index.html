@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom Tailwind Config -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              'sans': ['Inter', 'system-ui', 'sans-serif'],
+            },
+            colors: {
+              primary: {
+                50: '#eff6ff',
+                500: '#3b82f6',
+                600: '#2563eb',
+                700: '#1d4ed8',
+              },
+              secondary: {
+                50: '#f8fafc',
+                500: '#64748b',
+                600: '#475569',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - Route History Viewer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-br from-slate-50 to-blue-50 min-h-screen font-sans">
+    <div class="max-w-7xl mx-auto p-6">
+        <header class="bg-white/90 backdrop-blur-md rounded-xl shadow-lg p-6 mb-6 border border-gray-200">
+            <h1>Route History Viewer</h1>
+        </header>
+        <div class="section filters">
+            <div class="form-group">
+                <label for="vehicle">Select Vehicle</label>
+                <select id="vehicle">
+                    <option>MH-12-AB-1234</option>
+                    <option>GJ-05-CD-5678</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="date-range">Date Range</label>
+                <input type="text" id="date-range" value="2025-08-28 to 2025-08-29">
+            </div>
+            <button class="bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-white font-medium px-6 py-3 rounded-lg shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-200">[search] View History</button>
+        </div>
+        <div class="section route-details">
+            <div class="map-placeholder">
+                <span>ROUTE VISUALIZATION ON MAP</span>
+            </div>
+            <div class="trip-summary">
+                <strong>Total Distance:</strong> 125 km | <strong>Total Trips:</strong> 3 | <strong>Total Alerts:</strong> 1
+            </div>
+        </div>
+        <div class="section">
+            <h2>Trip Log</h2>
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>Start Time</th>
+                        <th>End Time</th>
+                        <th>Duration</th>
+                        <th>Distance</th>
+                        <th>Alerts</th>
+                        <th>Details</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>2025-08-29 09:05 AM</td>
+                        <td>2025-08-29 10:30 AM</td>
+                        <td>1h 25m</td>
+                        <td>55 km</td>
+                        <td>1 (Overspeed)</td>
+                        <td><a href="#">View Details</a></td>
+                    </tr>
+                    <tr>
+                        <td>2025-08-29 11:15 AM</td>
+                        <td>2025-08-29 12:00 PM</td>
+                        <td>45m</td>
+                        <td>30 km</td>
+                        <td>0</td>
+                        <td><a href="#">View Details</a></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</body>
+</html>

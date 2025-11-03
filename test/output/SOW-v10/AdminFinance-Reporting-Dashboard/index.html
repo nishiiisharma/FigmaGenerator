@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - Admin/Finance: Reporting Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="wireframe-container">
+        <header class="header">
+            <h1>Reporting Dashboard</h1>
+            <button class="btn">Export [PDF/CSV]</button>
+        </header>
+
+        <section class="filters">
+            <div class="filter-group">
+                <label for="filter-report">Report Type:</label>
+                <select id="filter-report" class="form-control">
+                    <option>Provider Booking Tracing</option>
+                    <option>% On-Time Completion</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <label>Date Range:</label>
+                <input type="text" class="form-control" placeholder="DD/MM/YYYY - DD/MM/YYYY">
+            </div>
+             <div class="filter-group">
+                <label for="filter-provider">Provider:</label>
+                <select id="filter-provider" class="form-control">
+                    <option>All Providers</option>
+                </select>
+            </div>
+        </section>
+
+        <section class="reports-grid">
+            <div class="report-widget">
+                <h2>Provider Booking Tracing</h2>
+                <div class="image-placeholder">
+                    <span class="image-placeholder-text">[ Bar Chart: Bookings per Provider ]</span>
+                </div>
+            </div>
+            <div class="report-widget">
+                <h2>% On-Time Completion</h2>
+                <div class="image-placeholder">
+                    <span class="image-placeholder-text">[ Pie Chart: On-Time vs. Late ]</span>
+                </div>
+            </div>
+            <div class="report-widget">
+                <h2>Distance Deviation</h2>
+                <div class="image-placeholder">
+                    <span class="image-placeholder-text">[ Table: Avg. Distance from Scheduled Location ]</span>
+                </div>
+            </div>
+            <div class="report-widget">
+                <h2>Flagged Submissions</h2>
+                <p>Late: 12 | Missed: 3 | Cancelled: 5</p>
+                <div class="image-placeholder">
+                    <span class="image-placeholder-text">[ List of Flagged Bookings ]</span>
+                </div>
+            </div>
+        </section>
+    </div>
+</body>
+</html>

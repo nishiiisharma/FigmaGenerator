@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom Tailwind Config -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              'sans': ['Inter', 'system-ui', 'sans-serif'],
+            },
+            colors: {
+              primary: {
+                50: '#eff6ff',
+                500: '#3b82f6',
+                600: '#2563eb',
+                700: '#1d4ed8',
+              },
+              secondary: {
+                50: '#f8fafc',
+                500: '#64748b',
+                600: '#475569',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - Appointment Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-br from-slate-50 to-blue-50 min-h-screen font-sans">
+    <div class="max-w-7xl mx-auto p-6">
+        <header class="bg-white/80 backdrop-blur-md shadow-lg border-b border-gray-200">
+            <h1>Appointments</h1>
+            <button class="bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-white font-medium px-6 py-3 rounded-lg shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-200">+ New Appointment</button>
+        </header>
+
+        <section class="kpi-grid">
+            <div class="kpi-card"><h3>Total</h3><p>50</p></div>
+            <div class="kpi-card"><h3>Completed</h3><p>30</p></div>
+            <div class="kpi-card"><h3>Pending</h3><p>15</p></div>
+            <div class="kpi-card"><h3>Cancelled</h3><p>2</p></div>
+            <div class="kpi-card"><h3>No Show</h3><p>3</p></div>
+        </section>
+
+        <section class="calendar-controls">
+            <div class="filters">
+                <select><option>Country</option></select>
+                <select><option>Company</option></select>
+                <select><option>Store</option></select>
+                <select><option>Service</option></select>
+            </div>
+            <div class="view-switcher">
+                <input type="date" value="2023-10-27">
+                <button class="btn-secondary active">Day</button>
+                <button class="btn-secondary">Work Week</button>
+                <button class="btn-secondary">Week</button>
+                <button class="btn-secondary">Month</button>
+            </div>
+        </section>
+
+        <section class="calendar-view">
+            <div class="timeline">
+                <div>9:00 AM</div>
+                <div>10:00 AM</div>
+                <div>11:00 AM</div>
+                <div>12:00 PM</div>
+                <div>1:00 PM</div>
+                <div>2:00 PM</div>
+                <div>3:00 PM</div>
+            </div>
+            <div class="schedule-grid">
+                <div class="room-header">Room 1</div>
+                <div class="room-header">Room 2</div>
+                <div class="room-header">Room 3</div>
+                
+                <div class="room-column">
+                    <div class="appointment-block pending" style="top: 60px; height: 90px;">
+                        <strong>J. Doe</strong><br>Eye Exam
+                    </div>
+                </div>
+                <div class="room-column">
+                    <div class="appointment-block completed" style="top: 0px; height: 60px;">
+                        <strong>A. Smith</strong><br>Checkup
+                    </div>
+                     <div class="appointment-block noshow" style="top: 120px; height: 60px;">
+                        <strong>B. Jones</strong><br>Fitting
+                    </div>
+                </div>
+                <div class="room-column"></div>
+            </div>
+        </section>
+    </div>
+</body>
+</html>

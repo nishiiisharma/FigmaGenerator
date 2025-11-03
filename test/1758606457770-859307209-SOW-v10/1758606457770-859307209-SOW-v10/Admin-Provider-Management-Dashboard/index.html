@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom Tailwind Config -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              'sans': ['Inter', 'system-ui', 'sans-serif'],
+            },
+            colors: {
+              primary: {
+                50: '#eff6ff',
+                500: '#3b82f6',
+                600: '#2563eb',
+                700: '#1d4ed8',
+              },
+              secondary: {
+                50: '#f8fafc',
+                500: '#64748b',
+                600: '#475569',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - Admin: Provider Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-br from-slate-50 to-blue-50 min-h-screen font-sans">
+    <div class="max-w-7xl mx-auto p-6">
+        <header class="bg-white/90 backdrop-blur-md rounded-xl shadow-lg p-6 mb-6 border border-gray-200">
+            <h1>Provider Management</h1>
+            <div class="header-actions">
+                <button class="bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-white font-medium px-6 py-3 rounded-lg shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-200">Invite New Provider</button>
+            </div>
+        </header>
+
+        <main>
+            <section class="filters">
+                <input type="text" placeholder="Search by provider name...">
+                <select>
+                    <option>Filter by Status</option>
+                    <option>Approved</option>
+                    <option>Pending Verification</option>
+                    <option>Rejected</option>
+                    <option>Deactivated</option>
+                </select>
+            </section>
+            
+            <table class="table-container">
+                <thead>
+                    <tr>
+                        <th>Provider Name</th>
+                        <th>Contact Email</th>
+                        <th>Status</th>
+                        <th>Onboarded Date</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Care Solutions Inc.</td>
+                        <td>contact@caresolutions.com</td>
+                        <td><span class="status status-approved">Approved</span></td>
+                        <td>25 Aug 2025</td>
+                        <td><a href="#">View</a> | <a href="#">Deactivate</a></td>
+                    </tr>
+                    <tr>
+                        <td>Health First Pty Ltd</td>
+                        <td>admin@healthfirst.com</td>
+                        <td><span class="status status-pending">Pending Verification</span></td>
+                        <td>28 Aug 2025</td>
+                        <td><a href="#">Review</a> | <a href="#">Reject</a></td>
+                    </tr>
+                    <tr>
+                        <td>Elderly Assistance Co.</td>
+                        <td>support@elderlyassist.com</td>
+                        <td><span class="status status-rejected">Rejected</span></td>
+                        <td>20 Aug 2025</td>
+                        <td><a href="#">View History</a></td>
+                    </tr>
+                     <tr>
+                        <td>Community Helpers</td>
+                        <td>info@communityhelpers.org</td>
+                        <td><span class="status status-deactivated">Deactivated</span></td>
+                        <td>15 Jul 2025</td>
+                        <td><a href="#">View</a> | <a href="#">Activate</a></td>
+                    </tr>
+                </tbody>
+            </table>
+        </main>
+    </div>
+</body>
+</html>

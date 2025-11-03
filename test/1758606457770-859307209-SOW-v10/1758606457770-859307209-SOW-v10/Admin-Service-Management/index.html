@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom Tailwind Config -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              'sans': ['Inter', 'system-ui', 'sans-serif'],
+            },
+            colors: {
+              primary: {
+                50: '#eff6ff',
+                500: '#3b82f6',
+                600: '#2563eb',
+                700: '#1d4ed8',
+              },
+              secondary: {
+                50: '#f8fafc',
+                500: '#64748b',
+                600: '#475569',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - Admin: Service Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-br from-slate-50 to-blue-50 min-h-screen font-sans">
+    <div class="max-w-7xl mx-auto p-6">
+        <header class="bg-white/90 backdrop-blur-md rounded-xl shadow-lg p-6 mb-6 border border-gray-200">
+            <h1>Service Management</h1>
+            <div class="header-actions">
+                <button class="bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-white font-medium px-6 py-3 rounded-lg shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-200">Add New Service</button>
+            </div>
+        </header>
+
+        <main>
+            <section class="add-service-form" style="display: none;">
+                <h2>Add/Edit Service</h2>
+                <form>
+                    <div class="form-group">
+                        <label for="service-name">Service Name</label>
+                        <input type="text" id="service-name" placeholder="e.g., Nursing, Personal Care">
+                    </div>
+                    <div class="form-group">
+                        <label for="service-code">Service Code / Category (Optional)</label>
+                        <input type="text" id="service-code" placeholder="e.g., NUR-01">
+                    </div>
+                    <div class="form-actions">
+                        <button type="submit" class="bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-white font-medium px-6 py-3 rounded-lg shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-200">Save Service</button>
+                        <button type="button" class="btn btn-secondary">Cancel</button>
+                    </div>
+                </form>
+            </section>
+
+            <section class="service-list">
+                <h2>Existing Services</h2>
+                <table class="table-container">
+                    <thead>
+                        <tr>
+                            <th>Service Name</th>
+                            <th>Service Code</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Nursing</td>
+                            <td>NUR-01</td>
+                            <td><a href="#">Edit</a> | <a href="#">Remove</a></td>
+                        </tr>
+                        <tr>
+                            <td>Personal Care</td>
+                            <td>PC-05</td>
+                            <td><a href="#">Edit</a> | <a href="#">Remove</a></td>
+                        </tr>
+                        <tr>
+                            <td>Allied Health</td>
+                            <td>AH-03</td>
+                            <td><a href="#">Edit</a> | <a href="#">Remove</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+        </main>
+    </div>
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom Tailwind Config -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              'sans': ['Inter', 'system-ui', 'sans-serif'],
+            },
+            colors: {
+              primary: {
+                50: '#eff6ff',
+                500: '#3b82f6',
+                600: '#2563eb',
+                700: '#1d4ed8',
+              },
+              secondary: {
+                50: '#f8fafc',
+                500: '#64748b',
+                600: '#475569',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - Device Management Screen</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-br from-slate-50 to-blue-50 min-h-screen font-sans">
+    <div class="admin-panel">
+        <div class="bg-white/90 backdrop-blur-md rounded-xl shadow-lg p-6 mb-6 border border-gray-200">
+            <h1>Device Management</h1>
+        </div>
+        <div class="bg-white/80 backdrop-blur-sm rounded-xl shadow-lg p-6 mb-6 border border-gray-200">
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Device ID</th>
+                            <th>Location</th>
+                            <th>Status</th>
+                            <th>Version</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>ALG-Z100-001</td>
+                            <td>Store A</td>
+                            <td>Online</td>
+                            <td>1.0</td>
+                            <td><button class="btn-action">Push Update</button></td>
+                        </tr>
+                        <tr>
+                            <td>ALG-Z100-002</td>
+                            <td>Store A</td>
+                            <td>Offline</td>
+                            <td>1.0</td>
+                            <td><button class="btn-action" disabled>Push Update</button></td>
+                        </tr>
+                        <tr>
+                            <td>ALG-Z100-003</td>
+                            <td>Store B</td>
+                            <td>Online</td>
+                            <td>0.9</td>
+                            <td><button class="btn-action">Push Update</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="action-buttons">
+                 <button class="btn-secondary">Back to Home</button>
+                 <button class="btn-primary">Update All Devices</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

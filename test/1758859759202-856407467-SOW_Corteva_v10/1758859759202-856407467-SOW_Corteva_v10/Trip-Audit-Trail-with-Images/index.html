@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom Tailwind Config -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              'sans': ['Inter', 'system-ui', 'sans-serif'],
+            },
+            colors: {
+              primary: {
+                50: '#eff6ff',
+                500: '#3b82f6',
+                600: '#2563eb',
+                700: '#1d4ed8',
+              },
+              secondary: {
+                50: '#f8fafc',
+                500: '#64748b',
+                600: '#475569',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - Trip Audit Trail with Images</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-br from-slate-50 to-blue-50 min-h-screen font-sans">
+    <div class="container">
+        <header class="page-header">
+            <h1>Trip Audit Trail</h1>
+        </header>
+        <section class="filters-section">
+            <input type="text" placeholder="Search by Employee, Vehicle, or Date...">
+            <button class="btn-secondary">Search</button>
+        </section>
+
+        <section class="trip-details-section">
+            <h2>Trip Details for MH-12-AB-1234 on 2025-08-28</h2>
+            <div class="trip-content">
+                <div class="trip-map-info">
+                    <div class="map-placeholder image-placeholder"></div>
+                    <ul class="trip-stats">
+                        <li><strong>Driver:</strong> John Doe</li>
+                        <li><strong>Start Time:</strong> 09:05 AM</li>
+                        <li><strong>End Time:</strong> 11:20 AM</li>
+                        <li><strong>Duration:</strong> 2h 15m</li>
+                        <li><strong>Distance:</strong> 45.8 km</li>
+                    </ul>
+                </div>
+                <div class="trip-images">
+                    <h3>Uploaded Images & Audit Log</h3>
+                    <div class="image-gallery">
+                        <div class="image-card">
+                            <div class="image-placeholder"></div>
+                            <p>Before Trip - Odometer</p>
+                            <span>Uploaded: 09:04 AM</span>
+                        </div>
+                        <div class="image-card">
+                            <div class="image-placeholder"></div>
+                            <p>After Trip - Odometer</p>
+                            <span>Uploaded: 11:22 AM</span>
+                        </div>
+                        <div class="image-card">
+                            <div class="image-placeholder"></div>
+                            <p>Client Site Visit Proof</p>
+                            <span>Uploaded: 10:30 AM</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+</body>
+</html>

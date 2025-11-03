@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom Tailwind Config -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              'sans': ['Inter', 'system-ui', 'sans-serif'],
+            },
+            colors: {
+              primary: {
+                50: '#eff6ff',
+                500: '#3b82f6',
+                600: '#2563eb',
+                700: '#1d4ed8',
+              },
+              secondary: {
+                50: '#f8fafc',
+                500: '#64748b',
+                600: '#475569',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - Admin: Provider Verification</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-br from-slate-50 to-blue-50 min-h-screen font-sans">
+    <div class="container">
+        <header class="module-header">
+            <h1>Verify Provider: Wellness Partners</h1>
+        </header>
+
+        <div class="verification-layout">
+            <div class="content-box provider-details">
+                <h2>Provider Details</h2>
+                <p><strong>Company Name:</strong> Wellness Partners</p>
+                <p><strong>Contact Email:</strong> admin@wellness.com</p>
+                <p><strong>Address:</strong> 123 Health St, Melbourne VIC 3000</p>
+                <p><strong>Services:</strong> Nursing, Personal Care</p>
+                <p><strong>Regions:</strong> VIC North</p>
+            </div>
+
+            <div class="content-box document-review">
+                <h2>Documents for Review</h2>
+                <ul class="document-list">
+                    <li>
+                        <span>Business License.pdf</span>
+                        <div class="doc-actions">
+                            <a href="#">View</a>
+                        </div>
+                    </li>
+                    <li>
+                        <span>Insurance_Cert.pdf</span>
+                         <div class="doc-actions">
+                            <a href="#">View</a>
+                        </div>
+                    </li>
+                    <li>
+                        <span>Missing Document: Police Check</span>
+                         <div class="doc-actions">
+                            <span>[!] Missing</span>
+                        </div>
+                    </li>
+                </ul>
+                <div class="form-group">
+                    <label for="rejection-reason">Rejection/Resubmission Reason (if applicable)</label>
+                    <textarea id="rejection-reason" rows="3"></textarea>
+                </div>
+            </div>
+        </div>
+
+        <div class="form-actions-main">
+            <button class="btn-primary btn-approve">Approve Provider</button>
+            <button class="btn-reject">Reject (Request Resubmission)</button>
+        </div>
+    </div>
+</body>
+</html>

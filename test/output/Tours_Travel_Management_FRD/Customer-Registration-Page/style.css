@@ -1,0 +1,72 @@
+/* CSS for Wireframe: Customer Registration Page */
+/* --- General Wireframe Styles --- */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #FFFFFF;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+.container {
+    width: 100%;
+    padding: 20px;
+    border: 1px solid #CCCCCC;
+    background-color: #F5F5F5;
+}
+.btn {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    background-color: #666666;
+    color: #FFFFFF;
+    text-align: center;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+}
+a {
+    color: #333;
+    text-decoration: underline;
+}
+a:hover {
+    text-decoration: none;
+}
+h1, h2, h3 {
+    margin-top: 0;
+}
+/* --- Module-Specific Styles --- */
+.form-container {
+    max-width: 400px;
+    text-align: center;
+}
+.form-container header h1 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+.form-container header p {
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+.form-group {
+    margin-bottom: 15px;
+    text-align: left;
+}
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+.form-group input {
+    width: calc(100% - 20px);
+    padding: 10px;
+    border: 1px solid #CCCCCC;
+    background-color: #FFFFFF;
+    font-size: 14px;
+}
+.form-container footer {
+    margin-top: 20px;
+}

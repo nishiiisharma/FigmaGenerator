@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom Tailwind Config -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              'sans': ['Inter', 'system-ui', 'sans-serif'],
+            },
+            colors: {
+              primary: {
+                50: '#eff6ff',
+                500: '#3b82f6',
+                600: '#2563eb',
+                700: '#1d4ed8',
+              },
+              secondary: {
+                50: '#f8fafc',
+                500: '#64748b',
+                600: '#475569',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - Room Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-br from-slate-50 to-blue-50 min-h-screen font-sans">
+    <div class="max-w-7xl mx-auto p-6">
+        <header class="bg-white/80 backdrop-blur-md shadow-lg border-b border-gray-200">
+            <h1>Room Management</h1>
+        </header>
+
+        <section class="filters-section">
+            <div class="filter-group">
+                <label for="companyFilter">Company</label>
+                <select id="companyFilter"><option>All Companies</option></select>
+            </div>
+            <div class="filter-group">
+                <label for="countryFilter">Country</label>
+                <select id="countryFilter"><option>All Countries</option></select>
+            </div>
+            <div class="filter-group">
+                <label for="storeFilter">Store</label>
+                <select id="storeFilter"><option>All Stores</option></select>
+            </div>
+        </section>
+
+        <section class="bg-white/80 backdrop-blur-sm rounded-xl shadow-lg p-6 border border-gray-200">
+            <h2>Add Room</h2>
+            <div class="form-grid">
+                <div class="form-group">
+                    <label for="roomName">Room Name*</label>
+                    <input type="text" id="roomName">
+                </div>
+                <div class="form-group">
+                    <label for="roomDesc">Room Description</label>
+                    <textarea id="roomDesc" rows="3"></textarea>
+                </div>
+                <div class="form-actions">
+                    <button class="bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-white font-medium px-6 py-3 rounded-lg shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-200">Save</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="data-table-section">
+            <h2>Rooms List</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Room Name</th>
+                        <th>Description</th>
+                        <th>Store</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Exam Room 1</td>
+                        <td>Main examination room</td>
+                        <td>Dubai Mall Store</td>
+                        <td class="action-links">[Edit] [Delete]</td>
+                    </tr>
+                    <tr>
+                        <td>Exam Room 2</td>
+                        <td>Secondary examination room</td>
+                        <td>Dubai Mall Store</td>
+                        <td class="action-links">[Edit] [Delete]</td>
+                    </tr>
+                    <tr>
+                        <td>Contact Lens Area</td>
+                        <td>For fitting contact lenses</td>
+                        <td>Mall of the Emirates Store</td>
+                        <td class="action-links">[Edit] [Delete]</td>
+                    </tr>
+                </tbody>
+            </table>
+            <div class="pagination">
+                <span>&lt; Previous</span>
+                <span>1</span>
+                <span>Next &gt;</span>
+            </div>
+        </section>
+    </div>
+</body>
+</html>

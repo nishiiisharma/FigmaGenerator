@@ -1,0 +1,32 @@
+{
+  "name": "figma-document-processor",
+  "version": "1.0.0",
+  "description": "Beautiful web interface for document processing and UI generation",
+  "main": "server.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "nodemon server.js",
+    "client": "cd client && npm start",
+    "build": "cd client && npm run build",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "multer": "^1.4.5-lts.1",
+    "cors": "^2.8.5",
+    "socket.io": "^4.7.2",
+    "axios": "^1.5.0",
+    "pdf-parse": "^1.1.1",
+    "mammoth": "^1.6.0",
+    "adm-zip": "^0.5.10",
+    "fs-extra": "^11.1.1",
+    "path": "^0.12.7"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1",
+    "concurrently": "^8.2.0"
+  },
+  "keywords": ["document", "processing", "ui", "generation", "figma"],
+  "author": "Your Name",
+  "license": "MIT"
+}

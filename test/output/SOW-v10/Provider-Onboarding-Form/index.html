@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - Provider: Onboarding Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="wireframe-container">
+        <header class="header">
+            <h1>Provider Onboarding</h1>
+        </header>
+
+        <section class="form-section">
+            <h2>Company Details</h2>
+            <div class="form-group">
+                <label for="company-name">Company Name</label>
+                <input type="text" id="company-name" class="form-control">
+            </div>
+            <div class="form-group">
+                <label for="contact-person">Primary Contact Person</label>
+                <input type="text" id="contact-person" class="form-control">
+            </div>
+             <div class="form-group">
+                <label for="contact-email">Contact Email</label>
+                <input type="email" id="contact-email" class="form-control">
+            </div>
+            <div class="form-group">
+                <label for="contact-phone">Contact Phone</label>
+                <input type="tel" id="contact-phone" class="form-control">
+            </div>
+        </section>
+
+        <section class="form-section">
+            <h2>Services & Regions</h2>
+             <div class="form-group">
+                <label>Services Offered</label>
+                <div class="checkbox-group">
+                    <label><input type="checkbox"> Nursing</label>
+                    <label><input type="checkbox"> Personal Care</label>
+                    <label><input type="checkbox"> Allied Health</label>
+                </div>
+            </div>
+             <div class="form-group">
+                <label>Service Regions</label>
+                <div class="checkbox-group">
+                    <label><input type="checkbox"> Sydney East</label>
+                    <label><input type="checkbox"> VIC North</label>
+                    <label><input type="checkbox"> Campbelltown</label>
+                </div>
+            </div>
+        </section>
+        
+        <section class="form-section">
+            <h2>Document Uploads</h2>
+            <p>Please upload all required compliance documents.</p>
+            <div class="document-upload">
+                <label>Business License</label>
+                <div class="upload-control">
+                    <input type="text" class="form-control" placeholder="No file selected" readonly>
+                    <button class="btn btn-secondary">Browse...</button>
+                </div>
+            </div>
+             <div class="document-upload">
+                <label>Insurance Certificate (Expiry: DD/MM/YYYY)</label>
+                <div class="upload-control">
+                    <input type="text" class="form-control" placeholder="No file selected" readonly>
+                    <button class="btn btn-secondary">Browse...</button>
+                </div>
+            </div>
+             <div class="document-upload">
+                <label>Staff Certifications (Expiry: DD/MM/YYYY)</label>
+                <div class="upload-control">
+                    <input type="text" class="form-control" placeholder="No file selected" readonly>
+                    <button class="btn btn-secondary">Browse...</button>
+                </div>
+            </div>
+        </section>
+
+        <div class="form-actions">
+            <button class="btn">Submit for Approval</button>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,62 @@
+/* CSS for Wireframe: Care Partner: New Service Booking */
+/* --- General Wireframe Styles --- */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #FFFFFF;
+    color: #333333;
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+* { box-sizing: border-box; }
+
+.wireframe-container {
+    width: 100%;
+    max-width: 960px;
+    margin: 20px auto;
+    padding: 20px;
+    border: 1px solid #CCCCCC;
+    background-color: #F5F5F5;
+}
+
+.header { padding-bottom: 20px; margin-bottom: 20px; border-bottom: 1px solid #CCCCCC; }
+h1 { font-size: 24px; font-weight: bold; margin: 0; }
+h2 { font-size: 20px; font-weight: bold; margin-bottom: 15px; }
+
+.btn {
+    display: inline-block;
+    padding: 10px 15px;
+    border: none;
+    background-color: #666666;
+    color: #FFFFFF;
+    text-align: center;
+    font-size: 14px;
+    cursor: pointer;
+}
+.btn-secondary { background-color: transparent; border: 1px solid #666666; color: #333333; }
+
+.form-group { margin-bottom: 15px; }
+.form-group label { display: block; margin-bottom: 5px; font-weight: bold; }
+.form-control { width: 100%; padding: 8px; border: 1px solid #CCCCCC; background-color: #FFFFFF; font-size: 14px; }
+.form-actions { margin-top: 40px; text-align: right; }
+.form-section { padding-bottom: 20px; margin-bottom: 20px; border-bottom: 1px solid #CCCCCC; }
+.form-section:last-of-type { border-bottom: none; }
+
+select.form-control {
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23333' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: right 8px center;
+    background-size: 1em;
+}
+
+/* --- Specific Module Styles --- */
+.service-item {
+    padding: 15px;
+    border: 1px solid #CCCCCC;
+    margin-bottom: 15px;
+    background-color: #FFFFFF;
+}

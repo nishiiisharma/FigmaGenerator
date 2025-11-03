@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom Tailwind Config -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              'sans': ['Inter', 'system-ui', 'sans-serif'],
+            },
+            colors: {
+              primary: {
+                50: '#eff6ff',
+                500: '#3b82f6',
+                600: '#2563eb',
+                700: '#1d4ed8',
+              },
+              secondary: {
+                50: '#f8fafc',
+                500: '#64748b',
+                600: '#475569',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - Company Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-br from-slate-50 to-blue-50 min-h-screen font-sans">
+    <div class="app-layout">
+        <aside class="sidebar">
+            <h2 class="sidebar-header">OABS</h2>
+            <nav class="sidebar-nav">
+                <a href="#" class="nav-item">Dashboard</a>
+                <a href="#" class="nav-item">Appointments</a>
+                <a href="#" class="nav-item">Employee Management</a>
+                <a href="#" class="nav-item active">Company Management</a>
+                <a href="#" class="nav-item">Store Management</a>
+                <a href="#" class="nav-item">Room Management</a>
+                <a href="#" class="nav-item">Service Management</a>
+                <a href="#" class="nav-item">Role Management</a>
+                <a href="#" class="nav-item">Permission Management</a>
+            </nav>
+        </aside>
+        <main class="main-content">
+            <header class="bg-white/80 backdrop-blur-md shadow-lg border-b border-gray-200">
+                <h1>Edit Company Information: Magrabi Retail Group</h1>
+                <div class="header-actions">
+                    <button class="bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-white font-medium px-6 py-3 rounded-lg shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-200">Save Changes</button>
+                    <button class="btn-secondary">Cancel</button>
+                </div>
+            </header>
+
+            <div class="container">
+                <div class="section">
+                    <h2>General Information</h2>
+                    <div class="info-grid">
+                        <div><strong>Company Code:</strong> MRG</div>
+                        <div><strong>Company Name:</strong> Magrabi Retail Group</div>
+                        <div><strong>Chain Name:</strong> Magrabi</div>
+                        <div><strong>Country:</strong> UAE</div>
+                    </div>
+                </div>
+
+                <div class="section">
+                    <div class="section-header">
+                        <h2>Public Holidays</h2>
+                        <div class="toggle">[toggle on]</div>
+                    </div>
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="holidayDate">Date</label>
+                            <input type="text" id="holidayDate" placeholder="Select Date">
+                        </div>
+                        <div class="form-group">
+                            <label for="holidayDesc">Description</label>
+                            <input type="text" id="holidayDesc" placeholder="e.g., National Day">
+                        </div>
+                        <button class="bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-white font-medium px-6 py-3 rounded-lg shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-200">Add Holiday</button>
+                    </div>
+                    <div class="table-container">
+                        <table>
+                            <thead><tr><th>Date</th><th>Description</th><th>Action</th></tr></thead>
+                            <tbody>
+                                <tr><td>2024-12-02</td><td>National Day</td><td><a href="#">[delete]</a></td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="section">
+                    <div class="section-header">
+                        <h2>Special Occasion</h2>
+                        <div class="toggle">[toggle on]</div>
+                    </div>
+                    <div class="form-group">
+                        <label for="reason">Reason</label>
+                        <input type="text" id="reason" placeholder="e.g., Ramadan Hours">
+                    </div>
+                    <div class="form-grid-2col">
+                        <div class="form-group"><label for="startDate">Start Date</label><input type="text" id="startDate"></div>
+                        <div class="form-group"><label for="endDate">End Date</label><input type="text" id="endDate"></div>
+                    </div>
+                    <div class="form-grid-2col">
+                        <div class="form-group"><label>Working Hours</label><input type="text" placeholder="Start Time"></div>
+                        <div class="form-group"><label>&nbsp;</label><input type="text" placeholder="End Time"></div>
+                    </div>
+                    <div class="form-grid-2col">
+                        <div class="form-group"><label>Break Hours</label><input type="text" placeholder="Start Time"></div>
+                        <div class="form-group"><label>&nbsp;</label><input type="text" placeholder="End Time"></div>
+                    </div>
+                    <button class="bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-white font-medium px-6 py-3 rounded-lg shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-200">Add Occasion</button>
+                    <div class="table-container">
+                       <table>
+                            <thead><tr><th>Reason</th><th>Date Range</th><th>Action</th></tr></thead>
+                            <tbody><tr><td>Ramadan</td><td>2024-03-10 to 2024-04-09</td><td><a href="#">[edit]</a> <a href="#">[delete]</a></td></tr></tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

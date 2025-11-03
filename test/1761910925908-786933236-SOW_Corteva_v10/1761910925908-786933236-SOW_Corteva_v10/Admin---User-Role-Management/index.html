@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom Tailwind Config -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              'sans': ['Inter', 'system-ui', 'sans-serif'],
+            },
+            colors: {
+              primary: {
+                50: '#eff6ff',
+                500: '#3b82f6',
+                600: '#2563eb',
+                700: '#1d4ed8',
+              },
+              secondary: {
+                50: '#f8fafc',
+                500: '#64748b',
+                600: '#475569',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - User Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-br from-slate-50 to-blue-50 min-h-screen font-sans">
+    <div class="max-w-7xl mx-auto p-6">
+        <header class="bg-white/80 backdrop-blur-md shadow-lg border-b border-gray-200">
+            <h1>Vehicle Tracking System</h1>
+            <div class="header-controls">
+                <span>[user] admin@corteva.com</span>
+                <select name="language" id="language">
+                    <option value="en">English</option>
+                    <option value="hi">Hindi</option>
+                </select>
+                <span>[logout]</span>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <div class="page-header">
+                <h2>User & Role Management</h2>
+                <div class="page-actions">
+                    <button class="bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-white font-medium px-6 py-3 rounded-lg shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-200">[+] Add New User</button>
+                </div>
+            </div>
+
+            <div class="filter-bar">
+                <div class="form-group">
+                    <label for="search-user">Search User</label>
+                    <input type="text" id="search-user" placeholder="Search by name or email...">
+                </div>
+                <div class="form-group">
+                    <label for="role-filter">Filter by Role</label>
+                    <select id="role-filter">
+                        <option>All Roles</option>
+                        <option>Admin</option>
+                        <option>Zonal Manager</option>
+                        <option>Cluster Manager</option>
+                        <option>Employee</option>
+                    </select>
+                </div>
+                <button class="bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-white font-medium px-6 py-3 rounded-lg shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-200">Search</button>
+            </div>
+            
+            <div class="card">
+                <h3>All Users</h3>
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>User Name</th>
+                            <th>Email Address</th>
+                            <th>Role</th>
+                            <th>Zone / Cluster</th>
+                            <th>Status</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Amit Sharma</td>
+                            <td>amit.s@corteva.com</td>
+                            <td>Zonal Manager</td>
+                            <td>North Zone</td>
+                            <td>Active</td>
+                            <td><a href="#">Edit</a> | <a href="#">Deactivate</a></td>
+                        </tr>
+                        <tr>
+                            <td>Priya Singh</td>
+                            <td>priya.s@corteva.com</td>
+                            <td>Cluster Manager</td>
+                            <td>Pune Cluster</td>
+                            <td>Active</td>
+                            <td><a href="#">Edit</a> | <a href="#">Deactivate</a></td>
+                        </tr>
+                        <tr>
+                            <td>Rohan Verma</td>
+                            <td>rohan.v@corteva.com</td>
+                            <td>Employee</td>
+                            <td>Pune Cluster</td>
+                            <td>Inactive</td>
+                            <td><a href="#">Edit</a> | <a href="#">Activate</a></td>
+                        </tr>
+                        <tr>
+                            <td>Super Admin</td>
+                            <td>admin@corteva.com</td>
+                            <td>Admin</td>
+                            <td>All</td>
+                            <td>Active</td>
+                            <td><a href="#">Edit</a> | <a href="#">Deactivate</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

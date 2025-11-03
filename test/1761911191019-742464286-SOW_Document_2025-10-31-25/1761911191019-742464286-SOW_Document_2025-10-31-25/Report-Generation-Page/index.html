@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom Tailwind Config -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              'sans': ['Inter', 'system-ui', 'sans-serif'],
+            },
+            colors: {
+              primary: {
+                50: '#eff6ff',
+                500: '#3b82f6',
+                600: '#2563eb',
+                700: '#1d4ed8',
+              },
+              secondary: {
+                50: '#f8fafc',
+                500: '#64748b',
+                600: '#475569',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - Report Generation Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-br from-slate-50 to-blue-50 min-h-screen font-sans">
+    <div class="container">
+        <h1>Reports</h1>
+        <div class="filters-container">
+            <h3>Report Filters</h3>
+            <div class="filter-grid">
+                <div class="form-group">
+                    <label>Report Type</label>
+                    <select>
+                        <option>Overall Kilometers Report</option>
+                        <option>Vehicle & Employee Report</option>
+                        <option>KMS Data per Vehicle/Cluster</option>
+                        <option>Drive Count Report</option>
+                        <option>Zoning Analytics</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Date Range</label>
+                    <select><option>Last 30 Days</option></select>
+                </div>
+                <div class="form-group">
+                    <label>Vehicle/Cluster</label>
+                    <select><option>All Vehicles</option></select>
+                </div>
+                <div class="form-group button-group">
+                    <button class="bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-white font-medium px-6 py-3 rounded-lg shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-200">Generate Report</button>
+                </div>
+            </div>
+        </div>
+        <div class="results-container">
+            <div class="bg-white/90 backdrop-blur-md rounded-xl shadow-lg p-6 mb-6 border border-gray-200">
+                <h3>Results: Overall Kilometers Report</h3>
+                <button class="bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-white font-medium px-6 py-3 rounded-lg shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-200">Export [csv]</button>
+            </div>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Vehicle ID</th>
+                        <th>Driver</th>
+                        <th>Start Date</th>
+                        <th>End Date</th>
+                        <th>Total Kilometers</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>DXB-12345</td>
+                        <td>Jane Smith</td>
+                        <td>2024-01-01</td>
+                        <td>2024-01-31</td>
+                        <td>2,450 km</td>
+                    </tr>
+                    <tr>
+                        <td>AUH-54321</td>
+                        <td>Mike Johnson</td>
+                        <td>2024-01-01</td>
+                        <td>2024-01-31</td>
+                        <td>1,980 km</td>
+                    </tr>
+                </tbody>
+            </table>
+            <div class="pagination">
+                <span>&lt; Previous</span>
+                <span>1</span>
+                <span>Next &gt;</span>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

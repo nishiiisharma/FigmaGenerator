@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom Tailwind Config -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              'sans': ['Inter', 'system-ui', 'sans-serif'],
+            },
+            colors: {
+              primary: {
+                50: '#eff6ff',
+                500: '#3b82f6',
+                600: '#2563eb',
+                700: '#1d4ed8',
+              },
+              secondary: {
+                50: '#f8fafc',
+                500: '#64748b',
+                600: '#475569',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - Care Partner - Booking Details</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-br from-slate-50 to-blue-50 min-h-screen font-sans">
+    <div class="main-container">
+        <header class="bg-white/90 backdrop-blur-md rounded-xl shadow-lg p-6 mb-6 border border-gray-200">
+            <h1>Care Partner Portal</h1>
+            <nav>
+                <span>[user_icon] care.partner@directcare.com</span>
+            </nav>
+        </header>
+
+        <main class="content-area">
+            <div class="page-header">
+                <h2>Booking Details: BK-2025-08-001</h2>
+                <span class="status-unassigned">Status: Unassigned</span>
+            </div>
+
+            <div class="grid-container">
+                <div class="grid-item">
+                    <h3>Booking Information</h3>
+                    <p><strong>Client:</strong> John Citizen</p>
+                    <p><strong>Address:</strong> 123 Sample St, Campbelltown SA</p>
+                    <p><strong>PO Number:</strong> PO-98765</p>
+                    <p><strong>Services:</strong> Nursing, Personal Care</p>
+                </div>
+                <div class="grid-item">
+                    <h3>Client QR Code</h3>
+                    <div class="qr-placeholder">
+                         <div class="image-placeholder"></div>
+                    </div>
+                    <button class="btn-secondary">Download QR Code</button>
+                </div>
+            </div>
+
+            <div class="assignment-container">
+                <h3>Provider Assignment</h3>
+                <div class="suggestion-box">
+                    <strong>[lightbulb] System Suggestion (Compliant & Available):</strong>
+                    <p>Healthy Homes Care</p>
+                </div>
+                <div class="form-group">
+                    <label for="provider-assign">Manually Assign Provider</label>
+                    <select id="provider-assign">
+                        <option>Choose from compliant providers...</option>
+                        <option>Healthy Homes Care</option>
+                        <option>Allied Health Partners</option>
+                    </select>
+                </div>
+                <div class="form-actions">
+                    <button class="btn-primary">Assign Provider & Notify</button>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

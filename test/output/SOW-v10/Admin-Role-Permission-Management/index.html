@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - Admin: Role & Permission Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="wireframe-container">
+        <header class="header">
+            <h1>Role & Permission Management</h1>
+        </header>
+
+        <div class="rbac-layout">
+            <aside class="role-list">
+                <h2>Roles</h2>
+                <ul>
+                    <li class="active"><a href="#">Admin</a></li>
+                    <li><a href="#">Care Partner</a></li>
+                    <li><a href="#">Provider Admin</a></li>
+                    <li><a href="#">Provider Staff</a></li>
+                    <li><a href="#">Finance</a></li>
+                </ul>
+                <button class="btn btn-secondary">[+] Add New Role</button>
+            </aside>
+            <main class="permission-details">
+                <h2>Permissions for: Care Partner</h2>
+                <div class="permission-group">
+                    <h3>Service Booking</h3>
+                    <label><input type="checkbox" checked> Create Bookings</label>
+                    <label><input type="checkbox" checked> View Own Bookings</label>
+                    <label><input type="checkbox" checked> Update Bookings</label>
+                    <label><input type="checkbox"> Delete Bookings</label>
+                </div>
+                 <div class="permission-group">
+                    <h3>Provider Management</h3>
+                    <label><input type="checkbox"> View Providers</label>
+                    <label><input type="checkbox"> Onboard Providers</label>
+                </div>
+                 <div class="permission-group">
+                    <h3>Reporting</h3>
+                    <label><input type="checkbox"> View Basic Reports</label>
+                    <label><input type="checkbox"> View Financial Reports</label>
+                </div>
+                <div class="form-actions">
+                    <button class="btn">Save Permissions</button>
+                </div>
+            </main>
+        </div>
+    </div>
+</body>
+</html>

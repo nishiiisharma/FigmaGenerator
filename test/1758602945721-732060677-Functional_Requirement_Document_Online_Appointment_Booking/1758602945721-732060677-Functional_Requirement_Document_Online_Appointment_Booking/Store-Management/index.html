@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom Tailwind Config -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              'sans': ['Inter', 'system-ui', 'sans-serif'],
+            },
+            colors: {
+              primary: {
+                50: '#eff6ff',
+                500: '#3b82f6',
+                600: '#2563eb',
+                700: '#1d4ed8',
+              },
+              secondary: {
+                50: '#f8fafc',
+                500: '#64748b',
+                600: '#475569',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - Store Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-br from-slate-50 to-blue-50 min-h-screen font-sans">
+    <div class="max-w-7xl mx-auto p-6">
+        <header class="bg-white/80 backdrop-blur-md shadow-lg border-b border-gray-200">
+            <h1>Edit Store: [Store Name]</h1>
+            <div class="store-status">
+                <span>Store Open / Close</span>
+                <label class="switch"><input type="checkbox" checked><div></div></label>
+            </div>
+        </header>
+
+        <section class="bg-white/80 backdrop-blur-sm rounded-xl shadow-lg p-6 border border-gray-200">
+            <h2>Working Day</h2>
+            <div class="working-day-form">
+                <div class="day-selector">
+                    <span>M</span><span>T</span><span class="selected">W</span><span>T</span><span>F</span><span>S</span><span>S</span>
+                </div>
+                <div class="time-inputs">
+                    <div class="form-group">
+                        <label>Working Hours</label>
+                        <div><input type="time" value="09:00"> - <input type="time" value="18:00"></div>
+                    </div>
+                    <div class="form-group">
+                        <label>Break Hours</label>
+                        <div><input type="time" value="13:00"> - <input type="time" value="14:00"></div>
+                    </div>
+                </div>
+                <button class="bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-white font-medium px-6 py-3 rounded-lg shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-200">Save Schedule</button>
+            </div>
+        </section>
+
+        <section class="bg-white/80 backdrop-blur-sm rounded-xl shadow-lg p-6 border border-gray-200">
+            <div class="toggle-header">
+                <h2>Special Occasion</h2>
+                <label class="switch"><input type="checkbox"><div></div></label>
+            </div>
+            <!-- Content for special occasion would be here, similar to Company Management -->
+        </section>
+
+        <section class="bg-white/80 backdrop-blur-sm rounded-xl shadow-lg p-6 border border-gray-200">
+            <h2>Assign Service to Room</h2>
+            <div class="assignment-form">
+                <div class="form-group"><label>Room*</label><select><option>Exam Room 1</option></select></div>
+                <div class="form-group"><label>Services*</label><select><option>Eye Exam</option></select></div>
+                <div class="form-group"><label>Service Provider</label><select><option>Dr. John Doe</option></select></div>
+                <div class="form-group"><label>Duration (Mins)</label><input type="number" value="30"></div>
+                <div class="form-group"><label>Buffer (Mins)</label><input type="number" value="5"></div>
+                <button class="bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-white font-medium px-6 py-3 rounded-lg shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-200">Add</button>
+            </div>
+            <div class="data-table-section">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Room</th>
+                            <th>Services</th>
+                            <th>Service Provider</th>
+                            <th>Status</th>
+                            <th>Unavailable Date</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Exam Room 1</td>
+                            <td>Eye Exam</td>
+                            <td>Dr. John Doe</td>
+                            <td><label class="switch"><input type="checkbox" checked><div></div></label></td>
+                            <td>-</td>
+                            <td class="action-links">[View Slots] [Delete]</td>
+                        </tr>
+                        <tr>
+                            <td>Exam Room 2</td>
+                            <td>Contact Lens Fitting</td>
+                            <td>Dr. Jane Smith</td>
+                            <td><label class="switch"><input type="checkbox"><div></div></label></td>
+                            <td>2023-11-01 to 2023-11-05</td>
+                            <td class="action-links">[View Slots] [Delete]</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <footer class="page-actions">
+            <button class="bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-white font-medium px-6 py-3 rounded-lg shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-200">Save All Changes</button>
+        </footer>
+    </div>
+</body>
+</html>

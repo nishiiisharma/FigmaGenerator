@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom Tailwind Config -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              'sans': ['Inter', 'system-ui', 'sans-serif'],
+            },
+            colors: {
+              primary: {
+                50: '#eff6ff',
+                500: '#3b82f6',
+                600: '#2563eb',
+                700: '#1d4ed8',
+              },
+              secondary: {
+                50: '#f8fafc',
+                500: '#64748b',
+                600: '#475569',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - Trip Details with Image Audit</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-br from-slate-50 to-blue-50 min-h-screen font-sans">
+    <div class="max-w-7xl mx-auto p-6">
+        <header class="bg-white/90 backdrop-blur-md rounded-xl shadow-lg p-6 mb-6 border border-gray-200">
+            <h1>Trip Details: 2025-08-29 09:05 AM</h1>
+            <a href="#">&lt; Back to Route History</a>
+        </header>
+
+        <div class="section trip-summary">
+            <div><strong>Vehicle:</strong> MH-12-AB-1234</div>
+            <div><strong>Driver:</strong> Peter Jones</div>
+            <div><strong>Distance:</strong> 55 km</div>
+            <div><strong>Duration:</strong> 1h 25m</div>
+        </div>
+
+        <div class="section">
+            <h2>Route Map</h2>
+            <div class="map-placeholder">
+                <span>TRIP ROUTE ON MAP</span>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Image Uploads & Audit Trail</h2>
+            <div class="image-gallery">
+                <div class="image-card">
+                    <div class="image-placeholder"></div>
+                    <div class="image-meta">
+                        <strong>Before Trip Photo</strong><br>
+                        Timestamp: 2025-08-29 09:03 AM<br>
+                        GPS: 18.5204° N, 73.8567° E
+                    </div>
+                </div>
+                <div class="image-card">
+                    <div class="image-placeholder"></div>
+                    <div class="image-meta">
+                        <strong>After Trip Photo</strong><br>
+                        Timestamp: 2025-08-29 10:32 AM<br>
+                        GPS: 19.0760° N, 72.8777° E
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

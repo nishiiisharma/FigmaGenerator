@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom Tailwind Config -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              'sans': ['Inter', 'system-ui', 'sans-serif'],
+            },
+            colors: {
+              primary: {
+                50: '#eff6ff',
+                500: '#3b82f6',
+                600: '#2563eb',
+                700: '#1d4ed8',
+              },
+              secondary: {
+                50: '#f8fafc',
+                500: '#64748b',
+                600: '#475569',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - Store Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-br from-slate-50 to-blue-50 min-h-screen font-sans">
+    <div class="app-layout">
+        <aside class="sidebar">
+            <h2 class="sidebar-header">OABS</h2>
+            <nav class="sidebar-nav">
+                <a href="#" class="nav-item">Dashboard</a>
+                <a href="#" class="nav-item">Appointments</a>
+                <a href="#" class="nav-item">Employee Management</a>
+                <a href="#" class="nav-item">Company Management</a>
+                <a href="#" class="nav-item active">Store Management</a>
+                <a href="#" class="nav-item">Room Management</a>
+                <a href="#" class="nav-item">Service Management</a>
+                <a href="#" class="nav-item">Role Management</a>
+                <a href="#" class="nav-item">Permission Management</a>
+            </nav>
+        </aside>
+        <main class="main-content">
+            <header class="bg-white/80 backdrop-blur-md shadow-lg border-b border-gray-200">
+                <h1>Edit Store: Dubai Mall</h1>
+                <div class="header-actions">
+                    <span>Store Open / Close [toggle]</span>
+                    <button class="bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-white font-medium px-6 py-3 rounded-lg shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-200">Save Changes</button>
+                </div>
+            </header>
+
+            <div class="container">
+                <div class="section">
+                    <h2>Working Day</h2>
+                    <p>Select Days: [M] [T] [W] [T] [F] [S] [S]</p>
+                    <div class="form-grid-2col">
+                        <div class="form-group"><label>Working Hours</label><input type="text" placeholder="Start Time"></div>
+                        <div class="form-group"><label>&nbsp;</label><input type="text" placeholder="End Time"></div>
+                    </div>
+                    <div class="form-grid-2col">
+                        <div class="form-group"><label>Break Hours</label><input type="text" placeholder="Start Time"></div>
+                        <div class="form-group"><label>&nbsp;</label><input type="text" placeholder="End Time"></div>
+                    </div>
+                    <button class="btn-secondary">Edit</button>
+                </div>
+
+                <div class="section">
+                    <div class="section-header">
+                        <h2>Special Occasion</h2>
+                        <div class="toggle">[toggle on]</div>
+                    </div>
+                    <p>This will override the regular working day schedule.</p>
+                </div>
+                
+                <div class="section">
+                    <h2>Assign Service to Room</h2>
+                    <div class="form-grid-assign">
+                        <div class="form-group"><label>Room*</label><select><option>Eye Test Room 1</option></select></div>
+                        <div class="form-group"><label>Services*</label><select><option>Standard Eye Test</option></select></div>
+                        <div class="form-group"><label>Service Provider</label><select><option>Dr. John Doe</option></select></div>
+                        <div class="form-group"><label>Duration (Mins)</label><input type="text" value="30"></div>
+                        <div class="form-group"><label>Buffer (Mins)</label><input type="text" value="5"></div>
+                        <button class="bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-white font-medium px-6 py-3 rounded-lg shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-200">Add</button>
+                    </div>
+                    <div class="table-container">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Room</th>
+                                    <th>Services</th>
+                                    <th>Service Provider</th>
+                                    <th>Room-Service Status</th>
+                                    <th>Unavailable Date</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Eye Test Room 1</td>
+                                    <td>Standard Eye Test</td>
+                                    <td>Dr. John Doe</td>
+                                    <td>[toggle on]</td>
+                                    <td>-</td>
+                                    <td><a href="#">[View Slots]</a> <a href="#">[delete]</a></td>
+                                </tr>
+                                <tr>
+                                    <td>Consultation Room A</td>
+                                    <td>Follow-up</td>
+                                    <td>-</td>
+                                    <td>[toggle off]</td>
+                                    <td>2023-11-01 to 2023-11-05</td>
+                                    <td><a href="#">[View Slots]</a> <a href="#">[delete]</a></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom Tailwind Config -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              'sans': ['Inter', 'system-ui', 'sans-serif'],
+            },
+            colors: {
+              primary: {
+                50: '#eff6ff',
+                500: '#3b82f6',
+                600: '#2563eb',
+                700: '#1d4ed8',
+              },
+              secondary: {
+                50: '#f8fafc',
+                500: '#64748b',
+                600: '#475569',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - Admin - User & Role Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-br from-slate-50 to-blue-50 min-h-screen font-sans">
+    <div class="container">
+        <header class="page-header">
+            <h1>User & Role Management</h1>
+            <button class="bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-white font-medium px-6 py-3 rounded-lg shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-200">[+] Add New User</button>
+        </header>
+
+        <section class="user-list-section">
+            <div class="table-header">
+                <h3>All Users</h3>
+                <input type="text" placeholder="[search] Filter users...">
+            </div>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Role</th>
+                        <th>Status</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Admin User</td>
+                        <td>admin@corteva.com</td>
+                        <td>Admin</td>
+                        <td>Active</td>
+                        <td><a href="#">Edit</a> | <a href="#">Deactivate</a></td>
+                    </tr>
+                    <tr>
+                        <td>John Doe</td>
+                        <td>john.doe@corteva.com</td>
+                        <td>Manager</td>
+                        <td>Active</td>
+                        <td><a href="#">Edit</a> | <a href="#">Deactivate</a></td>
+                    </tr>
+                    <tr>
+                        <td>Jane Smith</td>
+                        <td>jane.smith@corteva.com</td>
+                        <td>Zonal Manager</td>
+                        <td>Active</td>
+                        <td><a href="#">Edit</a> | <a href="#">Deactivate</a></td>
+                    </tr>
+                    <tr>
+                        <td>Raj Patel</td>
+                        <td>raj.patel@corteva.com</td>
+                        <td>Cluster Manager</td>
+                        <td>Inactive</td>
+                        <td><a href="#">Edit</a> | <a href="#">Activate</a></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </div>
+</body>
+</html>

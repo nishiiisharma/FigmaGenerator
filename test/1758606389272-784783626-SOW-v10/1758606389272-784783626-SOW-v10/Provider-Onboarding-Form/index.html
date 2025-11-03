@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom Tailwind Config -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              'sans': ['Inter', 'system-ui', 'sans-serif'],
+            },
+            colors: {
+              primary: {
+                50: '#eff6ff',
+                500: '#3b82f6',
+                600: '#2563eb',
+                700: '#1d4ed8',
+              },
+              secondary: {
+                50: '#f8fafc',
+                500: '#64748b',
+                600: '#475569',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - Provider: Onboarding Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-br from-slate-50 to-blue-50 min-h-screen font-sans">
+    <div class="container">
+        <header class="module-header">
+            <h1>Complete Your Onboarding</h1>
+        </header>
+
+        <form>
+            <div class="content-box">
+                <h2>Company Details</h2>
+                <div class="form-group">
+                    <label for="company-name">Company Name</label>
+                    <input type="text" id="company-name" name="company-name">
+                </div>
+                <div class="form-group">
+                    <label for="contact-email">Contact Email</label>
+                    <input type="text" id="contact-email" name="contact-email">
+                </div>
+                 <div class="form-group">
+                    <label for="address">Address</label>
+                    <input type="text" id="address" name="address">
+                </div>
+            </div>
+
+            <div class="content-box">
+                <h2>Services & Regions</h2>
+                 <div class="form-group">
+                    <label for="services">Services Offered (select multiple)</label>
+                    <select id="services" name="services" multiple size="4">
+                        <option>Nursing</option>
+                        <option>Personal Care</option>
+                        <option>Allied Health</option>
+                    </select>
+                </div>
+                 <div class="form-group">
+                    <label for="regions">Service Regions (select multiple)</label>
+                    <select id="regions" name="regions" multiple size="4">
+                        <option>Sydney East</option>
+                        <option>VIC North</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="content-box">
+                <h2>Document Uploads</h2>
+                <p>Please upload all required compliance documents.</p>
+                <div class="form-group">
+                    <label for="doc-license">Business License</label>
+                    <input type="file" id="doc-license" name="doc-license">
+                </div>
+                <div class="form-group">
+                    <label for="doc-insurance">Insurance Certificate</label>
+                    <input type="file" id="doc-insurance" name="doc-insurance">
+                </div>
+                <div class="form-group">
+                    <label for="doc-other">Other Certificates</label>
+                    <input type="file" id="doc-other" name="doc-other">
+                </div>
+            </div>
+
+            <div class="form-actions-main">
+                <button type="submit" class="btn-primary">Submit for Verification</button>
+            </div>
+        </form>
+    </div>
+</body>
+</html>

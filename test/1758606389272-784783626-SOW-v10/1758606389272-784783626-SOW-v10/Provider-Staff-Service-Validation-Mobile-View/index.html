@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom Tailwind Config -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              'sans': ['Inter', 'system-ui', 'sans-serif'],
+            },
+            colors: {
+              primary: {
+                50: '#eff6ff',
+                500: '#3b82f6',
+                600: '#2563eb',
+                700: '#1d4ed8',
+              },
+              secondary: {
+                50: '#f8fafc',
+                500: '#64748b',
+                600: '#475569',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - Service Validation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-br from-slate-50 to-blue-50 min-h-screen font-sans">
+    <div class="mobile-container">
+        <!-- Step 1: Scan Client QR -->
+        <div class="content-box step-card">
+            <header class="step-header">
+                <h2>Service Check-in: Step 1/3</h2>
+            </header>
+            <p class="instruction">Scan the QR code at the client's location to verify your arrival.</p>
+            <p class="geo-info">[i] Your location will be captured for validation.</p>
+            <button class="btn-primary btn-full">[camera] Scan Client QR Code</button>
+        </div>
+
+        <!-- Step 2: Upload Booking QR -->
+        <div class="content-box step-card">
+            <header class="step-header">
+                <h2>Service Check-in: Step 2/3</h2>
+            </header>
+            <p class="instruction">Upload the booking-specific QR code sent to you via Email/SMS.</p>
+            <div class="validation-message">
+                [✓] Location Matched: 123 Health St
+            </div>
+            <button class="btn-primary btn-full">[upload] Upload Booking QR</button>
+        </div>
+
+        <!-- Step 3: Upload ID -->
+        <div class="content-box step-card">
+            <header class="step-header">
+                <h2>Service Check-in: Step 3/3</h2>
+            </header>
+            <p class="instruction">Upload a photo of your identity proof to confirm you are the assigned staff member.</p>
+            <div class="validation-message">
+                [✓] Booking Details Matched
+            </div>
+            <button class="btn-primary btn-full">[upload] Upload ID Proof</button>
+            <button class="btn-secondary btn-full">Submit & Start Service</button>
+        </div>
+    </div>
+</body>
+</html>

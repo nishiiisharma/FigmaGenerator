@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom Tailwind Config -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              'sans': ['Inter', 'system-ui', 'sans-serif'],
+            },
+            colors: {
+              primary: {
+                50: '#eff6ff',
+                500: '#3b82f6',
+                600: '#2563eb',
+                700: '#1d4ed8',
+              },
+              secondary: {
+                50: '#f8fafc',
+                500: '#64748b',
+                600: '#475569',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - Reporting & Analytics</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-br from-slate-50 to-blue-50 min-h-screen font-sans">
+    <div class="max-w-7xl mx-auto p-6">
+        <header class="bg-white/90 backdrop-blur-md rounded-xl shadow-lg p-6 mb-6 border border-gray-200">
+            <h1>Reporting & Dashboards</h1>
+        </header>
+
+        <div class="section filters">
+            <div class="form-group">
+                <label for="report-type">Select Report</label>
+                <select id="report-type">
+                    <option>Daily Kilometers Summary</option>
+                    <option>Expense Summary</option>
+                    <option>Vehicle Usage Dashboard</option>
+                    <option>Safety Alert Analysis</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="date-range">Date Range</label>
+                <input type="text" id="date-range" value="This Month">
+            </div>
+            <div class="form-group">
+                <label for="region">Filter by Region</label>
+                <select id="region">
+                    <option>All Regions</option>
+                    <option>North Zone</option>
+                    <option>West Zone</option>
+                </select>
+            </div>
+            <button class="bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-white font-medium px-6 py-3 rounded-lg shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-200">[search] Generate Report</button>
+        </div>
+
+        <div class="section report-output">
+            <div class="report-header">
+                <h2>Daily Kilometers Summary (This Month)</h2>
+                <div class="actions">
+                    <button class="bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-white font-medium px-6 py-3 rounded-lg shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-200">Download as PDF</button>
+                    <button class="bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-white font-medium px-6 py-3 rounded-lg shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-200">Download as CSV</button>
+                </div>
+            </div>
+            <div class="report-content">
+                <div class="chart-placeholder">
+                    <span>CHART VISUALIZATION AREA</span>
+                </div>
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Employee</th>
+                            <th>Vehicle</th>
+                            <th>Total Distance (km)</th>
+                            <th>Number of Trips</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Peter Jones</td>
+                            <td>MH-12-AB-1234</td>
+                            <td>1,250</td>
+                            <td>45</td>
+                        </tr>
+                        <tr>
+                            <td>Susan Williams</td>
+                            <td>GJ-05-CD-5678</td>
+                            <td>980</td>
+                            <td>38</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom Tailwind Config -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              'sans': ['Inter', 'system-ui', 'sans-serif'],
+            },
+            colors: {
+              primary: {
+                50: '#eff6ff',
+                500: '#3b82f6',
+                600: '#2563eb',
+                700: '#1d4ed8',
+              },
+              secondary: {
+                50: '#f8fafc',
+                500: '#64748b',
+                600: '#475569',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - Appointment Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-br from-slate-50 to-blue-50 min-h-screen font-sans">
+    <div class="app-layout">
+        <aside class="sidebar">
+            <h2 class="sidebar-header">OABS</h2>
+            <nav class="sidebar-nav">
+                <a href="#" class="nav-item">Dashboard</a>
+                <a href="#" class="nav-item active">Appointments</a>
+                <a href="#" class="nav-item">Employee Management</a>
+                <a href="#" class="nav-item">Company Management</a>
+                <a href="#" class="nav-item">Store Management</a>
+                <a href="#" class="nav-item">Room Management</a>
+                <a href="#" class="nav-item">Service Management</a>
+                <a href="#" class="nav-item">Role Management</a>
+                <a href="#" class="nav-item">Permission Management</a>
+            </nav>
+        </aside>
+        <main class="main-content">
+            <header class="bg-white/80 backdrop-blur-md shadow-lg border-b border-gray-200">
+                <h1>Appointment Scheduler</h1>
+                <div class="header-actions">
+                    <button class="bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-white font-medium px-6 py-3 rounded-lg shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-200">+ New Appointment</button>
+                </div>
+            </header>
+
+            <div class="kpi-grid">
+                <div class="kpi-card"><h3>Total</h3><p class="kpi-value">150</p></div>
+                <div class="kpi-card"><h3>Completed</h3><p class="kpi-value">120</p></div>
+                <div class="kpi-card"><h3>Pending</h3><p class="kpi-value">20</p></div>
+                <div class="kpi-card"><h3>Cancelled</h3><p class="kpi-value">5</p></div>
+                <div class="kpi-card"><h3>No Show</h3><p class="kpi-value">5</p></div>
+            </div>
+
+            <div class="container">
+                <div class="calendar-header">
+                    <div class="filters-container">
+                        <select><option>Country</option></select>
+                        <select><option>Company</option></select>
+                        <select><option>Store</option></select>
+                        <select><option>Service</option></select>
+                    </div>
+                    <div class="view-controls">
+                        <input type="text" value="October 27, 2023" class="date-picker">
+                        <button class="btn-secondary">Day</button>
+                        <button class="btn-secondary">Work Week</button>
+                        <button class="btn-secondary">Week</button>
+                        <button class="btn-secondary">Month</button>
+                    </div>
+                </div>
+
+                <div class="room-schedule">
+                    <div class="time-column">
+                        <div class="time-slot"></div>
+                        <div class="time-slot">09:00 AM</div>
+                        <div class="time-slot">10:00 AM</div>
+                        <div class="time-slot">11:00 AM</div>
+                        <div class="time-slot">12:00 PM</div>
+                    </div>
+                    <div class="room-column">
+                        <div class="room-header">Room 1</div>
+                        <div class="appointment-card status-pending">10:00 - John Doe</div>
+                    </div>
+                    <div class="room-column">
+                        <div class="room-header">Room 2</div>
+                        <div class="appointment-card status-completed">09:00 - Jane Smith</div>
+                    </div>
+                    <div class="room-column">
+                        <div class="room-header">Room 3</div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

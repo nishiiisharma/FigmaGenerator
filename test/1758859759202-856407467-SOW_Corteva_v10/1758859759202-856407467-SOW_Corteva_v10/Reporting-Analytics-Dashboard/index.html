@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom Tailwind Config -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              'sans': ['Inter', 'system-ui', 'sans-serif'],
+            },
+            colors: {
+              primary: {
+                50: '#eff6ff',
+                500: '#3b82f6',
+                600: '#2563eb',
+                700: '#1d4ed8',
+              },
+              secondary: {
+                50: '#f8fafc',
+                500: '#64748b',
+                600: '#475569',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - Reporting & Analytics Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-br from-slate-50 to-blue-50 min-h-screen font-sans">
+    <div class="container">
+        <header class="page-header">
+            <h1>Reporting & Analytics</h1>
+            <div class="actions">
+                <button class="bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-white font-medium px-6 py-3 rounded-lg shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-200">[+] Generate Report</button>
+            </div>
+        </header>
+
+        <section class="filters-section">
+            <div class="filter-group">
+                <label for="date-range">Date Range</label>
+                <input type="text" id="date-range" value="01/08/2025 - 31/08/2025">
+            </div>
+            <div class="filter-group">
+                <label for="region">Region / Zone</label>
+                <select id="region"><option>All Regions</option></select>
+            </div>
+            <div class="filter-group">
+                <label for="employee">Employee</label>
+                <select id="employee"><option>All Employees</option></select>
+            </div>
+            <button class="btn-secondary">Apply Filters</button>
+        </section>
+
+        <section class="summary-cards">
+            <div class="card">
+                <h4>Total Distance</h4>
+                <p>12,450 km</p>
+            </div>
+            <div class="card">
+                <h4>Total Trips</h4>
+                <p>580</p>
+            </div>
+            <div class="card">
+                <h4>Total Expense</h4>
+                <p>₹ 87,150</p>
+            </div>
+            <div class="card">
+                <h4>Safety Alerts</h4>
+                <p>42</p>
+            </div>
+        </section>
+
+        <section class="report-table-section">
+            <div class="table-header">
+                <h3>Daily Travel Summary</h3>
+                <div class="table-actions">
+                    <button class="btn-secondary">[download] Download CSV</button>
+                    <button class="btn-secondary">[download] Download PDF</button>
+                </div>
+            </div>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Date</th>
+                        <th>Employee</th>
+                        <th>Vehicle</th>
+                        <th>Trips</th>
+                        <th>Distance (km)</th>
+                        <th>Expense (INR)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>2025-08-28</td>
+                        <td>John Doe</td>
+                        <td>MH-12-AB-1234</td>
+                        <td>4</td>
+                        <td>112.5</td>
+                        <td>787.50</td>
+                    </tr>
+                    <tr>
+                        <td>2025-08-28</td>
+                        <td>Jane Smith</td>
+                        <td>GJ-05-CD-5678</td>
+                        <td>6</td>
+                        <td>155.0</td>
+                        <td>1085.00</td>
+                    </tr>
+                    <tr>
+                        <td>2025-08-27</td>
+                        <td>John Doe</td>
+                        <td>MH-12-AB-1234</td>
+                        <td>3</td>
+                        <td>98.2</td>
+                        <td>687.40</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </div>
+</body>
+</html>

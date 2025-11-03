@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom Tailwind Config -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              'sans': ['Inter', 'system-ui', 'sans-serif'],
+            },
+            colors: {
+              primary: {
+                50: '#eff6ff',
+                500: '#3b82f6',
+                600: '#2563eb',
+                700: '#1d4ed8',
+              },
+              secondary: {
+                50: '#f8fafc',
+                500: '#64748b',
+                600: '#475569',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - Admin - Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-br from-slate-50 to-blue-50 min-h-screen font-sans">
+    <div class="mobile-container">
+        <header class="bg-white/90 backdrop-blur-md rounded-xl shadow-lg p-6 mb-6 border border-gray-200">
+            <h1>Admin Dashboard</h1>
+            <span class="header-icon">[logout]</span>
+        </header>
+
+        <main class="main-content">
+            <section class="kpi-grid">
+                <div class="kpi-card">
+                    <h4>Total Users</h4>
+                    <p>1,450</p>
+                </div>
+                <div class="kpi-card">
+                    <h4>Active Groups</h4>
+                    <p>210</p>
+                </div>
+                <div class="kpi-card">
+                    <h4>Pending Withdrawals</h4>
+                    <p>12</p>
+                </div>
+                <div class="kpi-card">
+                    <h4>Total Contributions (Month)</h4>
+                    <p>$85,300</p>
+                </div>
+            </section>
+            
+            <nav class="admin-nav">
+                <a href="#" class="nav-item">
+                    <span class="nav-icon">[users]</span>
+                    <span>User Management</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <span class="nav-icon">[groups]</span>
+                    <span>Group Oversight</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <span class="nav-icon">[approve]</span>
+                    <span>Withdrawal Approvals</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <span class="nav-icon">[report]</span>
+                    <span>Reporting & Analytics</span>
+                </a>
+            </nav>
+        </main>
+    </div>
+</body>
+</html>

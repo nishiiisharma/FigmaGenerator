@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom Tailwind Config -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              'sans': ['Inter', 'system-ui', 'sans-serif'],
+            },
+            colors: {
+              primary: {
+                50: '#eff6ff',
+                500: '#3b82f6',
+                600: '#2563eb',
+                700: '#1d4ed8',
+              },
+              secondary: {
+                50: '#f8fafc',
+                500: '#64748b',
+                600: '#475569',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - Admin - Reports Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-br from-slate-50 to-blue-50 min-h-screen font-sans">
+    <header class="bg-white/80 backdrop-blur-md shadow-lg border-b border-gray-200">
+        <div class="logo">LMS</div>
+        <div class="user-info">Admin [Logout]</div>
+    </header>
+    <div class="page-wrapper">
+        <nav class="bg-white/90 backdrop-blur-sm shadow-xl border-r border-gray-200">
+            <ul>
+                <li><a href="#">[icon] Dashboard</a></li>
+                <li><a href="#">[icon] Book Management</a></li>
+                <li><a href="#">[icon] Member Management</a></li>
+                <li><a href="#">[icon] Circulation Desk</a></li>
+                <li class="active"><a href="#">[icon] Reports</a></li>
+            </ul>
+        </nav>
+        <main class="main-content">
+            <h1>Reports</h1>
+            <section class="module-section">
+                <h2>Generate Report</h2>
+                <form class="report-form">
+                    <div class="form-group">
+                        <label for="report-type">Report Type</label>
+                        <select id="report-type">
+                            <option>Most Borrowed Books</option>
+                            <option>Fines Collected</option>
+                            <option>Books Currently on Loan</option>
+                            <option>Overdue Books</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="date-range">Date Range</label>
+                        <input type="text" id="date-range" value="01-Aug-2025 to 19-Aug-2025">
+                    </div>
+                    <button type="submit" class="bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-white font-medium px-6 py-3 rounded-lg shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-200">Generate Report</button>
+                </form>
+            </section>
+            <section class="module-section">
+                <h2>Report: Most Borrowed Books</h2>
+                <div class="report-output">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Rank</th>
+                                <th>Book Title</th>
+                                <th>Author</th>
+                                <th>Times Borrowed</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>1</td>
+                                <td>Clean Code</td>
+                                <td>Robert C. Martin</td>
+                                <td>150</td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td>The Design of Everyday Things</td>
+                                <td>Don Norman</td>
+                                <td>125</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+    </div>
+</body>
+</html>

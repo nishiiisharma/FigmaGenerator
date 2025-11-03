@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom Tailwind Config -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              'sans': ['Inter', 'system-ui', 'sans-serif'],
+            },
+            colors: {
+              primary: {
+                50: '#eff6ff',
+                500: '#3b82f6',
+                600: '#2563eb',
+                700: '#1d4ed8',
+              },
+              secondary: {
+                50: '#f8fafc',
+                500: '#64748b',
+                600: '#475569',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - Home Screen</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-br from-slate-50 to-blue-50 min-h-screen font-sans">
+    <div class="pos-screen">
+        <div class="bg-white/90 backdrop-blur-md rounded-xl shadow-lg p-6 mb-6 border border-gray-200">
+            <h1>POS Management App</h1>
+            <div class="status-bar">
+                <span>[wifi]</span>
+                <span>[battery]</span>
+                <span>10:30 AM</span>
+            </div>
+        </div>
+        <div class="bg-white/80 backdrop-blur-sm rounded-xl shadow-lg p-6 mb-6 border border-gray-200">
+            <div class="menu-grid">
+                <button class="menu-button">Purchase</button>
+                <button class="menu-button">Purchase + Cashback</button>
+                <button class="menu-button">Balance Enquiry</button>
+                <button class="menu-button">Mobile Wallet</button>
+                <button class="menu-button">Reports</button>
+                <button class="menu-button">Device Management</button>
+                <button class="menu-button">Key Exchange</button>
+                <button class="menu-button">[Settings]</button>
+            </div>
+        </div>
+        <div class="footer">
+            <p>Device ID: ALG-Z100-001 | Version: 1.0</p>
+        </div>
+    </div>
+</body>
+</html>

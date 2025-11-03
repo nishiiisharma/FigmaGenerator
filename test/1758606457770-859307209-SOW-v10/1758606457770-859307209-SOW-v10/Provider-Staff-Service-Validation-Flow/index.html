@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom Tailwind Config -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              'sans': ['Inter', 'system-ui', 'sans-serif'],
+            },
+            colors: {
+              primary: {
+                50: '#eff6ff',
+                500: '#3b82f6',
+                600: '#2563eb',
+                700: '#1d4ed8',
+              },
+              secondary: {
+                50: '#f8fafc',
+                500: '#64748b',
+                600: '#475569',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - Service Validation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-br from-slate-50 to-blue-50 min-h-screen font-sans">
+    <div class="mobile-container">
+        <!-- Step 1: Scan Client QR -->
+        <div class="validation-step">
+            <h2>Service Check-in</h2>
+            <p>Scan the client's QR code to begin.</p>
+            <div class="qr-scanner-placeholder">[QR Scanner View]</div>
+            <button class="bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-white font-medium px-6 py-3 rounded-lg shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-200">Scan QR Code</button>
+        </div>
+
+        <!-- Step 2: Geo-location Check (System action) -->
+        <div class="validation-step" style="display:none;">
+             <h2>Location Verified</h2>
+             <p>[Checkmark Icon] Geo-location matches booking address.</p>
+             <button class="bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-white font-medium px-6 py-3 rounded-lg shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-200">Next</button>
+        </div>
+
+        <!-- Step 3: Upload Booking QR -->
+        <div class="validation-step" style="display:none;">
+            <h2>Upload Your QR Code</h2>
+            <p>Upload the booking-specific QR code sent to you via email/SMS.</p>
+            <button class="btn btn-secondary">Upload from Phone</button>
+        </div>
+        
+        <!-- Step 4: Upload ID -->
+        <div class="validation-step" style="display:none;">
+            <h2>Verify Identity</h2>
+            <p>Upload a photo of your identity proof.</p>
+            <button class="btn btn-secondary">Take Photo / Upload</button>
+        </div>
+        
+        <!-- Step 5: Confirmation -->
+        <div class="validation-step" style="display:none;">
+            <h2>Check-in Complete</h2>
+            <p>Your service check-in is verified and recorded.</p>
+            <p>Booking: PO-2025-002</p>
+            <p>Client: Jane Doe</p>
+            <p>Time: 29 Aug 2025, 02:05 PM</p>
+            <button class="bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-white font-medium px-6 py-3 rounded-lg shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-200">Done</button>
+        </div>
+    </div>
+</body>
+</html>

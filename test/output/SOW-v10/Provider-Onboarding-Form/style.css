@@ -1,0 +1,51 @@
+/* CSS for Wireframe: Provider: Onboarding Form */
+/* --- General Wireframe Styles --- */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #FFFFFF;
+    color: #333333;
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+* { box-sizing: border-box; }
+
+.wireframe-container {
+    width: 100%;
+    max-width: 960px;
+    margin: 20px auto;
+    padding: 20px;
+    border: 1px solid #CCCCCC;
+    background-color: #F5F5F5;
+}
+
+.header { padding-bottom: 20px; margin-bottom: 20px; border-bottom: 1px solid #CCCCCC; }
+h1 { font-size: 24px; font-weight: bold; margin: 0; }
+h2 { font-size: 20px; font-weight: bold; margin-bottom: 15px; }
+
+.btn {
+    display: inline-block;
+    padding: 10px 15px;
+    border: none;
+    background-color: #666666;
+    color: #FFFFFF;
+    text-align: center;
+    font-size: 14px;
+    cursor: pointer;
+}
+.btn-secondary { background-color: transparent; border: 1px solid #666666; color: #333333; }
+
+.form-group { margin-bottom: 15px; }
+.form-group label { display: block; margin-bottom: 5px; font-weight: bold; }
+.form-control { width: 100%; padding: 8px; border: 1px solid #CCCCCC; background-color: #FFFFFF; font-size: 14px; }
+.form-actions { margin-top: 40px; text-align: right; }
+.form-section { padding-bottom: 20px; margin-bottom: 20px; border-bottom: 1px solid #CCCCCC; }
+.form-section:last-of-type { border-bottom: none; }
+
+/* --- Specific Module Styles --- */
+.checkbox-group label { display: block; margin-bottom: 5px; font-weight: normal; }
+.document-upload { margin-bottom: 15px; }
+.document-upload label { display: block; margin-bottom: 5px; font-weight: bold; }
+.upload-control { display: flex; }
+.upload-control .form-control { border-right: none; }

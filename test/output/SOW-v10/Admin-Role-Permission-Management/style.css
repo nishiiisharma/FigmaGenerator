@@ -1,0 +1,52 @@
+/* CSS for Wireframe: Admin: Role & Permission Management */
+/* --- General Wireframe Styles --- */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #FFFFFF;
+    color: #333333;
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+* { box-sizing: border-box; }
+
+.wireframe-container {
+    width: 100%;
+    max-width: 960px;
+    margin: 20px auto;
+    padding: 20px;
+    border: 1px solid #CCCCCC;
+    background-color: #F5F5F5;
+}
+
+.header { padding-bottom: 20px; margin-bottom: 20px; border-bottom: 1px solid #CCCCCC; }
+h1 { font-size: 24px; font-weight: bold; margin: 0; }
+h2 { font-size: 20px; font-weight: bold; margin: 0 0 15px 0; }
+h3 { font-size: 16px; font-weight: bold; margin-bottom: 10px; }
+
+.btn {
+    display: inline-block;
+    padding: 10px 15px;
+    border: none;
+    background-color: #666666;
+    color: #FFFFFF;
+    text-align: center;
+    font-size: 14px;
+    cursor: pointer;
+}
+.btn-secondary { background-color: transparent; border: 1px solid #666666; color: #333333; width: 100%; margin-top: 15px; }
+.form-actions { margin-top: 30px; text-align: right; }
+
+/* --- Specific Module Styles --- */
+.rbac-layout { display: flex; gap: 20px; }
+.role-list { width: 250px; flex-shrink: 0; }
+.role-list ul { list-style: none; padding: 0; margin: 0; border: 1px solid #CCCCCC; background-color: #FFFFFF; }
+.role-list li a { display: block; padding: 10px; text-decoration: none; color: #333333; border-bottom: 1px solid #CCCCCC; }
+.role-list li:last-child a { border-bottom: none; }
+.role-list li.active a { font-weight: bold; background-color: #E0E0E0; }
+.role-list li a:hover { background-color: #F0F0F0; }
+
+.permission-details { flex-grow: 1; }
+.permission-group { margin-bottom: 20px; }
+.permission-group label { display: block; margin-bottom: 8px; font-size: 14px; }

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom Tailwind Config -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              'sans': ['Inter', 'system-ui', 'sans-serif'],
+            },
+            colors: {
+              primary: {
+                50: '#eff6ff',
+                500: '#3b82f6',
+                600: '#2563eb',
+                700: '#1d4ed8',
+              },
+              secondary: {
+                50: '#f8fafc',
+                500: '#64748b',
+                600: '#475569',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - Mobile Wallet Payment Screen</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-br from-slate-50 to-blue-50 min-h-screen font-sans">
+    <div class="pos-screen">
+        <div class="bg-white/90 backdrop-blur-md rounded-xl shadow-lg p-6 mb-6 border border-gray-200">
+            <h1>Mobile Wallet Payment</h1>
+        </div>
+        <div class="bg-white/80 backdrop-blur-sm rounded-xl shadow-lg p-6 mb-6 border border-gray-200">
+            <div class="amount-info">
+                <span>Total Amount:</span>
+                <span class="amount">$ 25.50</span>
+            </div>
+            <p class="instruction">Select a wallet provider:</p>
+            <div class="wallet-options">
+                <button class="wallet-btn">O’ Mari</button>
+                <button class="wallet-btn">Innbucks</button>
+                <button class="wallet-btn">Ecocash</button>
+            </div>
+            <div class="qr-section">
+                <p>Scan QR code with your wallet app</p>
+                <div class="image-placeholder"></div>
+                <p class="status">Waiting for payment...</p>
+            </div>
+            <div class="action-buttons">
+                <button class="btn-secondary">Cancel</button>
+            </div>
+        </div>
+        <div class="footer">
+            <p>Device ID: ALG-Z100-001</p>
+        </div>
+    </div>
+</body>
+</html>

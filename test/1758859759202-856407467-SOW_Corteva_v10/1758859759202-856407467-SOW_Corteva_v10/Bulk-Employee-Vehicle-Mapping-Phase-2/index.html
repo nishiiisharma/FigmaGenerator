@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom Tailwind Config -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              'sans': ['Inter', 'system-ui', 'sans-serif'],
+            },
+            colors: {
+              primary: {
+                50: '#eff6ff',
+                500: '#3b82f6',
+                600: '#2563eb',
+                700: '#1d4ed8',
+              },
+              secondary: {
+                50: '#f8fafc',
+                500: '#64748b',
+                600: '#475569',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - Bulk Employee-Vehicle Mapping</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-br from-slate-50 to-blue-50 min-h-screen font-sans">
+    <div class="container">
+        <header class="page-header">
+            <h1>Bulk Employee-Vehicle Mapping</h1>
+        </header>
+
+        <section class="action-section">
+            <div class="card">
+                <h3>Upload Mapping File</h3>
+                <p>Upload a CSV file with columns: EmployeeID, VehicleID, AssignmentDate.</p>
+                <input type="file" id="csv-upload">
+                <button class="bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-white font-medium px-6 py-3 rounded-lg shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-200">Upload & Process</button>
+            </div>
+            <div class="card">
+                <h3>Download Mappings</h3>
+                <p>Download the current employee-vehicle mapping as a CSV file.</p>
+                <button class="btn-secondary">Download Current Mapping</button>
+            </div>
+        </section>
+
+        <section class="history-section">
+            <h3>Mapping History</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Date & Time</th>
+                        <th>Uploaded By</th>
+                        <th>Filename</th>
+                        <th>Status</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>2025-08-28 10:00</td>
+                        <td>Admin User</td>
+                        <td>august_mapping.csv</td>
+                        <td>Success (250 rows)</td>
+                        <td><a href="#">View Details</a> | <a href="#">Rollback</a></td>
+                    </tr>
+                    <tr>
+                        <td>2025-07-31 17:30</td>
+                        <td>Admin User</td>
+                        <td>july_update.csv</td>
+                        <td>Success (245 rows)</td>
+                        <td><a href="#">View Details</a></td>
+                    </tr>
+                    <tr>
+                        <td>2025-07-15 11:15</td>
+                        <td>Admin User</td>
+                        <td>new_hires.csv</td>
+                        <td>Failed (Invalid format)</td>
+                        <td><a href="#">View Error Log</a></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </div>
+</body>
+</html>

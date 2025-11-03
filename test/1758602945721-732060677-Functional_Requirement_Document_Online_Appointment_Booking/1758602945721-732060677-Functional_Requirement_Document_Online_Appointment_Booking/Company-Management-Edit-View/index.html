@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom Tailwind Config -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              'sans': ['Inter', 'system-ui', 'sans-serif'],
+            },
+            colors: {
+              primary: {
+                50: '#eff6ff',
+                500: '#3b82f6',
+                600: '#2563eb',
+                700: '#1d4ed8',
+              },
+              secondary: {
+                50: '#f8fafc',
+                500: '#64748b',
+                600: '#475569',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - Edit Company</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-br from-slate-50 to-blue-50 min-h-screen font-sans">
+    <div class="max-w-7xl mx-auto p-6">
+        <header class="bg-white/80 backdrop-blur-md shadow-lg border-b border-gray-200">
+            <h1>Edit Company Information</h1>
+            <div class="user-profile">
+                <span>[Lang]</span>
+                <span>Welcome, [Admin Name]</span>
+                <span>[Profile Icon]</span>
+            </div>
+        </header>
+        <p class="breadcrumbs">Company Management > Edit Company</p>
+        
+        <section class="bg-white/80 backdrop-blur-sm rounded-xl shadow-lg p-6 border border-gray-200">
+            <h2>General Information</h2>
+            <div class="info-grid">
+                <div><strong>Company Code:</strong> MGRB-UAE</div>
+                <div><strong>Company Name:</strong> Magrabi Retail Group</div>
+                <div><strong>Chain Name:</strong> Magrabi</div>
+                <div><strong>Country:</strong> UAE</div>
+            </div>
+        </section>
+
+        <section class="bg-white/80 backdrop-blur-sm rounded-xl shadow-lg p-6 border border-gray-200">
+            <div class="toggle-header">
+                <h2>Public Holidays</h2>
+                <label class="switch"><input type="checkbox"><div></div></label>
+            </div>
+            <div class="toggle-content">
+                <div class="holiday-form">
+                    <input type="date" id="holidayDate">
+                    <input type="text" id="holidayDesc" placeholder="Description">
+                    <button class="bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-white font-medium px-6 py-3 rounded-lg shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-200">Add Holiday</button>
+                </div>
+                <div class="holiday-list">
+                    <div class="list-item"><span>2024-12-02 - National Day</span><span>[delete]</span></div>
+                    <div class="list-item"><span>2025-01-01 - New Year's Day</span><span>[delete]</span></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-white/80 backdrop-blur-sm rounded-xl shadow-lg p-6 border border-gray-200">
+            <div class="toggle-header">
+                <h2>Special Occasion</h2>
+                <label class="switch"><input type="checkbox"><div></div></label>
+            </div>
+            <div class="toggle-content">
+                 <div class="special-occasion-form">
+                    <div class="form-row">
+                        <div class="form-group"><label>Reason</label><input type="text"></div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group"><label>Start Date</label><input type="date"></div>
+                        <div class="form-group"><label>End Date</label><input type="date"></div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group"><label>Working Hours Start Time</label><input type="time"></div>
+                        <div class="form-group"><label>Working Hours End Time</label><input type="time"></div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group"><label>Break Hours Start Time</label><input type="time"></div>
+                        <div class="form-group"><label>Break Hours End Time</label><input type="time"></div>
+                    </div>
+                    <div class="form-actions">
+                        <button class="btn-secondary">Clear</button>
+                        <button class="bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-white font-medium px-6 py-3 rounded-lg shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-200">Add</button>
+                    </div>
+                </div>
+                <div class="special-occasion-list">
+                    <!-- List of added special occasions would appear here -->
+                </div>
+            </div>
+        </section>
+        
+        <footer class="page-actions">
+            <button class="btn-secondary">Cancel</button>
+            <button class="bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-white font-medium px-6 py-3 rounded-lg shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-200">Save Changes</button>
+        </footer>
+    </div>
+</body>
+</html>

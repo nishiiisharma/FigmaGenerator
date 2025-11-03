@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - Admin: User Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="wireframe-container">
+        <header class="header">
+            <h1>User Management</h1>
+            <button class="btn">Add New User</button>
+        </header>
+
+        <section class="content">
+            <h2>Existing Users</h2>
+            <table class="wireframe-table">
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Role</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>John Doe</td>
+                        <td>john.doe@directcare.au</td>
+                        <td>Admin</td>
+                        <td><a href="#">Edit</a> / <a href="#">Deactivate</a></td>
+                    </tr>
+                    <tr>
+                        <td>Jane Smith</td>
+                        <td>jane.smith@directcare.au</td>
+                        <td>Care Partner</td>
+                        <td><a href="#">Edit</a> / <a href="#">Deactivate</a></td>
+                    </tr>
+                    <tr>
+                        <td>Peter Jones</td>
+                        <td>peter@hhc.com</td>
+                        <td>Provider Admin</td>
+                        <td><a href="#">Edit</a> / <a href="#">Deactivate</a></td>
+                    </tr>
+                    <tr>
+                        <td>Alice Williams</td>
+                        <td>finance@directcare.au</td>
+                        <td>Finance</td>
+                        <td><a href="#">Edit</a> / <a href="#">Deactivate</a></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section class="form-section">
+            <h2>Add/Edit User</h2>
+            <div class="form-group">
+                <label for="user-name">Full Name</label>
+                <input type="text" id="user-name" class="form-control">
+            </div>
+            <div class="form-group">
+                <label for="user-email">Email Address</label>
+                <input type="email" id="user-email" class="form-control">
+            </div>
+            <div class="form-group">
+                <label for="user-role">Assign Role</label>
+                <select id="user-role" class="form-control">
+                    <option>Select a role...</option>
+                    <option>Admin</option>
+                    <option>Care Partner</option>
+                    <option>Provider Admin</option>
+                    <option>Provider Staff</option>
+                    <option>Finance</option>
+                </select>
+            </div>
+            <div class="form-actions">
+                <button class="btn">Save User</button>
+                <button class="btn btn-secondary">Cancel</button>
+            </div>
+        </section>
+    </div>
+</body>
+</html>

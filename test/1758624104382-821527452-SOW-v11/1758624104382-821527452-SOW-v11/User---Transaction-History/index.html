@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom Tailwind Config -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              'sans': ['Inter', 'system-ui', 'sans-serif'],
+            },
+            colors: {
+              primary: {
+                50: '#eff6ff',
+                500: '#3b82f6',
+                600: '#2563eb',
+                700: '#1d4ed8',
+              },
+              secondary: {
+                50: '#f8fafc',
+                500: '#64748b',
+                600: '#475569',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - User - Transaction History</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-br from-slate-50 to-blue-50 min-h-screen font-sans">
+    <div class="mobile-container">
+        <header class="bg-white/90 backdrop-blur-md rounded-xl shadow-lg p-6 mb-6 border border-gray-200">
+            <span class="header-back">[back]</span>
+            <h1>Transaction History</h1>
+        </header>
+
+        <main class="main-content">
+            <div class="filters">
+                <select class="filter-select">
+                    <option>All Transactions</option>
+                    <option>Contributions</option>
+                    <option>Withdrawals</option>
+                </select>
+                <button class="button-export">[export] Export as PDF</button>
+            </div>
+
+            <div class="transaction-list">
+                <div class="date-header">September 2025</div>
+                <div class="list-item">
+                    <div class="item-icon">[+]</div>
+                    <div class="item-details">
+                        <p class="item-title">Contribution: Family Savings</p>
+                        <p class="item-subtitle">Sep 28, 2025 - Successful</p>
+                    </div>
+                    <div class="item-amount positive">+$100.00</div>
+                </div>
+                <div class="list-item">
+                    <div class="item-icon">[-]</div>
+                    <div class="item-details">
+                        <p class="item-title">Withdrawal: Office Pool</p>
+                        <p class="item-subtitle">Sep 15, 2025 - Approved</p>
+                    </div>
+                    <div class="item-amount negative">-$600.00</div>
+                </div>
+
+                <div class="date-header">August 2025</div>
+                 <div class="list-item">
+                    <div class="item-icon">[+]</div>
+                    <div class="item-details">
+                        <p class="item-title">Contribution: Office Pool</p>
+                        <p class="item-subtitle">Aug 28, 2025 - Successful</p>
+                    </div>
+                    <div class="item-amount positive">+$50.00</div>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

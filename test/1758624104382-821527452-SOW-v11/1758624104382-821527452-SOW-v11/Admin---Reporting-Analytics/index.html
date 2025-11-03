@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom Tailwind Config -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              'sans': ['Inter', 'system-ui', 'sans-serif'],
+            },
+            colors: {
+              primary: {
+                50: '#eff6ff',
+                500: '#3b82f6',
+                600: '#2563eb',
+                700: '#1d4ed8',
+              },
+              secondary: {
+                50: '#f8fafc',
+                500: '#64748b',
+                600: '#475569',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - Admin - Reporting & Analytics</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-br from-slate-50 to-blue-50 min-h-screen font-sans">
+    <div class="mobile-container">
+        <header class="bg-white/90 backdrop-blur-md rounded-xl shadow-lg p-6 mb-6 border border-gray-200">
+            <span class="header-back">[back]</span>
+            <h1>Reports</h1>
+        </header>
+        <main class="main-content">
+            <div class="form-group">
+                <label for="report-type">Report Type</label>
+                <select id="report-type" class="input-field">
+                    <option>Overall Financial Summary</option>
+                    <option>User Activity Report</option>
+                    <option>Group Performance Report</option>
+                </select>
+            </div>
+            
+            <section class="report-view">
+                <h3>Overall Financial Summary</h3>
+                <div class="date-range">
+                    <span>Date Range: Last 30 Days</span>
+                    <a href="#">Change</a>
+                </div>
+                
+                <div class="report-chart">
+                    <div class="image-placeholder"></div>
+                    <p class="chart-label">Contributions vs. Withdrawals</p>
+                </div>
+                
+                <div class="report-data">
+                    <div class="data-item">
+                        <span>Total Contributions</span>
+                        <strong>$85,300.00</strong>
+                    </div>
+                    <div class="data-item">
+                        <span>Total Withdrawals</span>
+                        <strong>$62,100.00</strong>
+                    </div>
+                     <div class="data-item">
+                        <span>Net Savings</span>
+                        <strong>$23,200.00</strong>
+                    </div>
+                    <div class="data-item">
+                        <span>Admin Fees Collected</span>
+                        <strong>$1,279.50</strong>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+</body>
+</html>

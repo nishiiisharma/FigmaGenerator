@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom Tailwind Config -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              'sans': ['Inter', 'system-ui', 'sans-serif'],
+            },
+            colors: {
+              primary: {
+                50: '#eff6ff',
+                500: '#3b82f6',
+                600: '#2563eb',
+                700: '#1d4ed8',
+              },
+              secondary: {
+                50: '#f8fafc',
+                500: '#64748b',
+                600: '#475569',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - Geofencing Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-br from-slate-50 to-blue-50 min-h-screen font-sans">
+    <div class="wireframe-container full-height">
+        <header class="bg-white/90 backdrop-blur-md rounded-xl shadow-lg p-6 mb-6 border border-gray-200">
+            <h1>Geofencing & Zoning</h1>
+        </header>
+        <div class="main-layout">
+            <aside class="sidebar">
+                <div class="sidebar-header">
+                    <button class="btn full-width">Create New Geofence</button>
+                </div>
+                <ul class="geofence-list">
+                    <li class="geofence-item active">
+                        <div class="geofence-name">Indianapolis Office</div>
+                        <div class="geofence-type">Site Boundary</div>
+                    </li>
+                    <li class="geofence-item">
+                        <div class="geofence-name">Surat Restricted Zone</div>
+                        <div class="geofence-type">Restricted Area</div>
+                    </li>
+                    <li class="geofence-item">
+                        <div class="geofence-name">Gujarat State</div>
+                        <div class="geofence-type">Operational Zone</div>
+                    </li>
+                </ul>
+            </aside>
+            <main class="main-content">
+                <div class="map-placeholder">
+                    <span>DRAW AND VIEW GEOFENCES ON MAP</span>
+                </div>
+                <div class="form-panel">
+                    <h3>Editing: Indianapolis Office</h3>
+                    <div class="form-group">
+                        <label for="geofence-name">Geofence Name</label>
+                        <input type="text" id="geofence-name" value="Indianapolis Office">
+                    </div>
+                    <div class="form-group">
+                        <label>Alert Rules</label>
+                        <div class="checkbox-group">
+                            <input type="checkbox" id="alert-entry" checked> <label for="alert-entry">Alert on Entry</label>
+                        </div>
+                        <div class="checkbox-group">
+                            <input type="checkbox" id="alert-exit" checked> <label for="alert-exit">Alert on Exit</label>
+                        </div>
+                    </div>
+                    <button class="bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-white font-medium px-6 py-3 rounded-lg shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-200">Save Changes</button>
+                </div>
+            </main>
+        </div>
+    </div>
+</body>
+</html>

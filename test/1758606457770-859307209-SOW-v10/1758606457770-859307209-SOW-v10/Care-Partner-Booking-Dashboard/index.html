@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom Tailwind Config -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              'sans': ['Inter', 'system-ui', 'sans-serif'],
+            },
+            colors: {
+              primary: {
+                50: '#eff6ff',
+                500: '#3b82f6',
+                600: '#2563eb',
+                700: '#1d4ed8',
+              },
+              secondary: {
+                50: '#f8fafc',
+                500: '#64748b',
+                600: '#475569',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - Booking Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-br from-slate-50 to-blue-50 min-h-screen font-sans">
+    <div class="max-w-7xl mx-auto p-6">
+        <header class="bg-white/90 backdrop-blur-md rounded-xl shadow-lg p-6 mb-6 border border-gray-200">
+            <h1>Service Bookings</h1>
+            <div class="header-actions">
+                <button class="bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-white font-medium px-6 py-3 rounded-lg shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-200">Create New Booking</button>
+            </div>
+        </header>
+
+        <main>
+            <section class="filters">
+                <input type="text" placeholder="Search by Client Name or PO#...">
+                <select>
+                    <option>Filter by Status</option>
+                    <option>Created</option>
+                    <option>Assigned</option>
+                    <option>In-Progress</option>
+                    <option>Completed</option>
+                    <option>Cancelled</option>
+                </select>
+            </section>
+            
+            <table class="table-container">
+                <thead>
+                    <tr>
+                        <th>PO Number</th>
+                        <th>Client Name</th>
+                        <th>Service</th>
+                        <th>Assigned Provider</th>
+                        <th>Status</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>PO-2025-001</td>
+                        <td>John Smith</td>
+                        <td>Nursing</td>
+                        <td>Care Solutions Inc.</td>
+                        <td><span class="status">Completed</span></td>
+                        <td><a href="#">View</a></td>
+                    </tr>
+                    <tr>
+                        <td>PO-2025-002</td>
+                        <td>Jane Doe</td>
+                        <td>Personal Care</td>
+                        <td>Health First Pty Ltd</td>
+                        <td><span class="status">In-Progress</span></td>
+                        <td><a href="#">View</a></td>
+                    </tr>
+                    <tr>
+                        <td>PO-2025-003</td>
+                        <td>Peter Jones</td>
+                        <td>Allied Health</td>
+                        <td>Care Solutions Inc.</td>
+                        <td><span class="status">Assigned</span></td>
+                        <td><a href="#">View</a> | <a href="#">Cancel</a></td>
+                    </tr>
+                     <tr>
+                        <td>PO-2025-004</td>
+                        <td>Mary Williams</td>
+                        <td>Nursing</td>
+                        <td>(Unassigned)</td>
+                        <td><span class="status">Created</span></td>
+                        <td><a href="#">Assign</a> | <a href="#">Edit</a></td>
+                    </tr>
+                </tbody>
+            </table>
+        </main>
+    </div>
+</body>
+</html>

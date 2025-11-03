@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - Admin Reports & Analytics</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard-layout">
+        <aside class="sidebar">
+            <div class="logo">Admin Panel</div>
+            <nav class="sidebar-nav">
+                <a href="#">[ ] Dashboard</a>
+                <a href="#">[ ] Packages</a>
+                <a href="#">[ ] Bookings</a>
+                <a href="#">[ ] Users</a>
+                <a href="#" class="active">[ ] Reports</a>
+            </nav>
+            <div class="sidebar-footer">
+                <a href="#">[ ] Logout</a>
+            </div>
+        </aside>
+        <div class="main-content">
+            <header class="main-header">
+                <h1>Reports & Analytics</h1>
+            </header>
+            <main>
+                <div class="report-filters">
+                    <div class="filter-item">
+                        <label>Report Type:</label>
+                        <select>
+                            <option>Sales Report</option>
+                            <option>Booking Statistics</option>
+                            <option>Customer Demographics</option>
+                        </select>
+                    </div>
+                    <div class="filter-item">
+                        <label>Date Range:</label>
+                        <input type="text" value="Last 30 Days">
+                    </div>
+                    <button class="btn">Generate Report</button>
+                </div>
+                <div class="report-content">
+                    <div class="chart-placeholder">
+                        <span>[ Chart: Sales Over Time ]</span>
+                    </div>
+                    <div class="chart-grid">
+                        <div class="chart-placeholder small">
+                            <span>[ Pie Chart: Bookings by Category ]</span>
+                        </div>
+                        <div class="chart-placeholder small">
+                             <span>[ Bar Chart: Top 5 Packages ]</span>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+</body>
+</html>

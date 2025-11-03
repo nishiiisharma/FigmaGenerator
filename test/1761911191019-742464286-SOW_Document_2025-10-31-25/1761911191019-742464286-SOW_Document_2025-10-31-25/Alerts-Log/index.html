@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom Tailwind Config -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              'sans': ['Inter', 'system-ui', 'sans-serif'],
+            },
+            colors: {
+              primary: {
+                50: '#eff6ff',
+                500: '#3b82f6',
+                600: '#2563eb',
+                700: '#1d4ed8',
+              },
+              secondary: {
+                50: '#f8fafc',
+                500: '#64748b',
+                600: '#475569',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - Alerts Log</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-br from-slate-50 to-blue-50 min-h-screen font-sans">
+    <div class="container">
+        <h1>Safety & Alerts Log</h1>
+        <div class="filters">
+            <input type="date" id="start-date">
+            <input type="date" id="end-date">
+            <select>
+                <option>All Alert Types</option>
+                <option>Over Speeding (>80 km/h)</option>
+                <option>High-Speed (>85 km/h)</option>
+                <option>Night Travel (After 8 PM)</option>
+                <option>Long-Distance (>300 km/day)</option>
+                <option>Restricted Hours (10 PM–5 AM)</option>
+            </select>
+            <input type="text" placeholder="Search by Vehicle ID...">
+            <button class="bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-white font-medium px-6 py-3 rounded-lg shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-200">Filter</button>
+        </div>
+        <table>
+            <thead>
+                <tr>
+                    <th>Timestamp</th>
+                    <th>Vehicle</th>
+                    <th>Alert Type</th>
+                    <th>Details</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>2024-01-31 09:15:22</td>
+                    <td>DXB-12345</td>
+                    <td>High-Speed (>85 km/h)</td>
+                    <td>Speed detected: 92 km/h</td>
+                    <td>Acknowledged</td>
+                </tr>
+                <tr>
+                    <td>2024-01-30 20:30:05</td>
+                    <td>AUH-54321</td>
+                    <td>Night Travel (After 8 PM)</td>
+                    <td>Vehicle in use at 8:30 PM</td>
+                    <td>New</td>
+                </tr>
+            </tbody>
+        </table>
+        <div class="pagination">
+            <span>&lt; Previous</span>
+            <span>1</span>
+            <span>Next &gt;</span>
+        </div>
+    </div>
+</body>
+</html>

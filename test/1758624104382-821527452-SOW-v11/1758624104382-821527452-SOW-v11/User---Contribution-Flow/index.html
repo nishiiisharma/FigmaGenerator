@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom Tailwind Config -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              'sans': ['Inter', 'system-ui', 'sans-serif'],
+            },
+            colors: {
+              primary: {
+                50: '#eff6ff',
+                500: '#3b82f6',
+                600: '#2563eb',
+                700: '#1d4ed8',
+              },
+              secondary: {
+                50: '#f8fafc',
+                500: '#64748b',
+                600: '#475569',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - User - Contribution Flow</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-br from-slate-50 to-blue-50 min-h-screen font-sans">
+    <div class="mobile-container">
+        <header class="bg-white/90 backdrop-blur-md rounded-xl shadow-lg p-6 mb-6 border border-gray-200">
+            <span class="header-back">[back]</span>
+            <h1>Make Contribution</h1>
+        </header>
+
+        <main class="main-content">
+            <form>
+                <div class="form-group">
+                    <label for="group-select">Select Group</label>
+                    <select id="group-select" class="input-field">
+                        <option>Family Savings ($100.00)</option>
+                        <option>Office Pool ($50.00)</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="amount">Amount</label>
+                    <input type="text" id="amount" class="input-field" value="$100.00" disabled>
+                </div>
+                
+                <div class="summary-box">
+                    <div class="summary-line">
+                        <span>Contribution Amount</span>
+                        <span>$100.00</span>
+                    </div>
+                    <div class="summary-line">
+                        <span>Admin Fee (1.5%)</span>
+                        <span>$1.50</span>
+                    </div>
+                    <div class="summary-line total">
+                        <span>Total To Pay</span>
+                        <span>$101.50</span>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Payment Method</label>
+                    <div class="payment-option">
+                        <span>[card] Visa **** 4242</span>
+                        <a href="#">Change</a>
+                    </div>
+                </div>
+
+                <button class="button button-primary">Pay $101.50</button>
+                
+                <div class="auto-deduct-option">
+                    <input type="checkbox" id="auto-deduct">
+                    <label for="auto-deduct">Set up automatic deduction for this group</label>
+                </div>
+            </form>
+        </main>
+    </div>
+</body>
+</html>

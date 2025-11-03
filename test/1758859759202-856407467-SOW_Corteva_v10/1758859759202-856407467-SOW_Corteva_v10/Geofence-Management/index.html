@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom Tailwind Config -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              'sans': ['Inter', 'system-ui', 'sans-serif'],
+            },
+            colors: {
+              primary: {
+                50: '#eff6ff',
+                500: '#3b82f6',
+                600: '#2563eb',
+                700: '#1d4ed8',
+              },
+              secondary: {
+                50: '#f8fafc',
+                500: '#64748b',
+                600: '#475569',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - Geofence Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-br from-slate-50 to-blue-50 min-h-screen font-sans">
+    <div class="app-layout">
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h3>Geofences</h3>
+                <button class="bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-white font-medium px-6 py-3 rounded-lg shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-200">[+] New Zone</button>
+            </div>
+            <ul class="geofence-list">
+                <li class="geofence-item active">
+                    <strong>Indianapolis HQ</strong>
+                    <span>Type: Restricted Area</span>
+                </li>
+                <li class="geofence-item">
+                    <strong>Surat Office</strong>
+                    <span>Type: Operational Zone</span>
+                </li>
+                 <li class="geofence-item">
+                    <strong>Zionsville Customer Site</strong>
+                    <span>Type: Customer Area</span>
+                </li>
+            </ul>
+        </aside>
+        <main class="main-content">
+            <header class="bg-white/80 backdrop-blur-md shadow-lg border-b border-gray-200">
+                <h1>Manage Geofence: Indianapolis HQ</h1>
+                <div class="actions">
+                    <button class="btn-secondary">Cancel</button>
+                    <button class="bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-white font-medium px-6 py-3 rounded-lg shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-200">Save Zone</button>
+                </div>
+            </header>
+            <div class="toolbar">
+                <span>Tools:</span>
+                <button class="tool-btn">[polygon]</button>
+                <button class="tool-btn">[circle]</button>
+                <button class="tool-btn">[edit points]</button>
+                <button class="tool-btn">[delete]</button>
+            </div>
+            <div class="map-container">
+                <div class="image-placeholder"></div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

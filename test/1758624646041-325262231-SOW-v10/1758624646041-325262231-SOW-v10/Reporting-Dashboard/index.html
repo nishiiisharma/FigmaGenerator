@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom Tailwind Config -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              'sans': ['Inter', 'system-ui', 'sans-serif'],
+            },
+            colors: {
+              primary: {
+                50: '#eff6ff',
+                500: '#3b82f6',
+                600: '#2563eb',
+                700: '#1d4ed8',
+              },
+              secondary: {
+                50: '#f8fafc',
+                500: '#64748b',
+                600: '#475569',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - Reporting Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-br from-slate-50 to-blue-50 min-h-screen font-sans">
+    <div class="main-container">
+        <header class="bg-white/90 backdrop-blur-md rounded-xl shadow-lg p-6 mb-6 border border-gray-200">
+            <h1>Admin Portal - Reports</h1>
+            <nav>
+                <span>[user_icon] finance@directcare.com</span>
+            </nav>
+        </header>
+
+        <main class="content-area">
+            <div class="page-header">
+                <h2>Provider Booking Tracing</h2>
+                <button class="btn-secondary">Export to CSV</button>
+            </div>
+
+            <div class="filters">
+                <select>
+                    <option>All Providers</option>
+                    <option>Healthy Homes Care</option>
+                    <option>Allied Health Partners</option>
+                </select>
+                <select>
+                    <option>All Regions</option>
+                    <option>Sydney East</option>
+                    <option>VIC North</option>
+                </select>
+                <input type="text" placeholder="Start Date">
+                <input type="text" placeholder="End Date">
+                <button class="btn-primary">Generate Report</button>
+            </div>
+
+            <div class="chart-container">
+                <h3>Bookings by Provider</h3>
+                <div class="chart-placeholder image-placeholder"></div>
+            </div>
+
+            <div class="data-table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Provider</th>
+                            <th>Region</th>
+                            <th>Service</th>
+                            <th>Total Bookings</th>
+                            <th>On-Time Completion %</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Healthy Homes Care</td>
+                            <td>Sydney East</td>
+                            <td>Personal Care</td>
+                            <td>45</td>
+                            <td>98%</td>
+                        </tr>
+                        <tr>
+                            <td>Healthy Homes Care</td>
+                            <td>VIC North</td>
+                            <td>Nursing</td>
+                            <td>22</td>
+                            <td>95%</td>
+                        </tr>
+                        <tr>
+                            <td>Allied Health Partners</td>
+                            <td>Sydney East</td>
+                            <td>Allied Health</td>
+                            <td>31</td>
+                            <td>100%</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

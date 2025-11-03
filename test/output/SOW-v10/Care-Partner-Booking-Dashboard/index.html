@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - Care Partner: Booking Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="wireframe-container">
+        <header class="header">
+            <h1>Booking Dashboard</h1>
+            <button class="btn">Create New Booking</button>
+        </header>
+
+        <section class="filters">
+            <div class="filter-group">
+                <label for="filter-status">Status:</label>
+                <select id="filter-status" class="form-control">
+                    <option>All</option>
+                    <option>Created</option>
+                    <option>Assigned</option>
+                    <option>In-Progress</option>
+                    <option>Completed</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <label for="filter-provider">Provider:</label>
+                <select id="filter-provider" class="form-control">
+                    <option>All Providers</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <label>Date Range:</label>
+                <input type="text" class="form-control" placeholder="DD/MM/YYYY - DD/MM/YYYY">
+            </div>
+        </section>
+
+        <section class="content">
+            <table class="wireframe-table">
+                <thead>
+                    <tr>
+                        <th>Booking ID</th>
+                        <th>Client Name</th>
+                        <th>Assigned Provider</th>
+                        <th>Status</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>BK-00123</td>
+                        <td>Robert Paulson</td>
+                        <td>Healthy Homes Care</td>
+                        <td>Completed</td>
+                        <td><a href="#">View Details</a></td>
+                    </tr>
+                    <tr>
+                        <td>BK-00124</td>
+                        <td>Maria Garcia</td>
+                        <td>Elite Nursing Co.</td>
+                        <td>In-Progress</td>
+                        <td><a href="#">View Details</a></td>
+                    </tr>
+                    <tr>
+                        <td>BK-00125</td>
+                        <td>Chen Wei</td>
+                        <td>Healthy Homes Care</td>
+                        <td>Assigned</td>
+                        <td><a href="#">View Details</a> / <a href="#">Download Client QR</a></td>
+                    </tr>
+                    <tr>
+                        <td>BK-00126</td>
+                        <td>Emily Carter</td>
+                        <td>-</td>
+                        <td>Created</td>
+                        <td><a href="#">View Details</a> / <a href="#">Assign Provider</a></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </div>
+</body>
+</html>

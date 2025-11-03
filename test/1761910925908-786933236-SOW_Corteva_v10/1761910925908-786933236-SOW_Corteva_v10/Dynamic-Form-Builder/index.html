@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom Tailwind Config -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              'sans': ['Inter', 'system-ui', 'sans-serif'],
+            },
+            colors: {
+              primary: {
+                50: '#eff6ff',
+                500: '#3b82f6',
+                600: '#2563eb',
+                700: '#1d4ed8',
+              },
+              secondary: {
+                50: '#f8fafc',
+                500: '#64748b',
+                600: '#475569',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - Form Builder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-br from-slate-50 to-blue-50 min-h-screen font-sans">
+    <div class="max-w-7xl mx-auto p-6">
+        <header class="bg-white/80 backdrop-blur-md shadow-lg border-b border-gray-200">
+            <h1>Vehicle Tracking System</h1>
+            <div class="header-controls">
+                <span>[user] admin@corteva.com</span>
+                <select name="language" id="language">
+                    <option value="en">English</option>
+                    <option value="hi">Hindi</option>
+                </select>
+                <span>[logout]</span>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <div class="page-header">
+                <h2>Dynamic Form Builder</h2>
+                <div class="page-actions">
+                    <button class="btn btn-primary">Save and Publish Form</button>
+                </div>
+            </div>
+            
+            <div class="form-builder-layout">
+                <aside class="toolbox card">
+                    <h3>Form Fields</h3>
+                    <p>Drag fields to the canvas on the right.</p>
+                    <div class="field-item">[+] Text Input</div>
+                    <div class="field-item">[+] Checkbox</div>
+                    <div class="field-item">[+] Dropdown Menu</div>
+                    <div class="field-item">[+] Date Picker</div>
+                    <div class="field-item">[+] Image Upload</div>
+                    <div class="field-item">[+] Signature</div>
+                </aside>
+
+                <div class="form-canvas card">
+                    <div class="form-meta">
+                        <div class="form-group">
+                            <label for="form-name">Form Name</label>
+                            <input type="text" id="form-name" value="Daily Vehicle Safety Check">
+                        </div>
+                        <div class="form-group">
+                            <label for="form-target">Assign To</label>
+                            <select id="form-target">
+                                <option>All Employees</option>
+                                <option>North Zone Drivers</option>
+                                <option>Pune Cluster</option>
+                            </select>
+                        </div>
+                    </div>
+                    <hr>
+                    <div class="canvas-area">
+                        <div class="form-field-placeholder">
+                            <label>Tyre Condition (OK/Not OK)</label>
+                            <select disabled><option>OK</option></select>
+                            <span class="field-controls">[edit] [delete]</span>
+                        </div>
+                        <div class="form-field-placeholder">
+                            <label>Headlights Working?</label>
+                            <div>
+                                <input type="checkbox" disabled> <label>Yes</label>
+                            </div>
+                            <span class="field-controls">[edit] [delete]</span>
+                        </div>
+                        <div class="form-field-placeholder">
+                            <label>Odometer Reading (Photo)</label>
+                            <div class="image-placeholder form-image-upload">
+                                <span>[Image Upload Area]</span>
+                            </div>
+                            <span class="field-controls">[edit] [delete]</span>
+                        </div>
+                         <div class="canvas-dropzone">
+                            <p>Drop fields here</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

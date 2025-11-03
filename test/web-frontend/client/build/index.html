@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#000000" />
+    <meta
+      name="description"
+      content="Transform your documents into beautiful, modern web interfaces with AI-powered UI generation"
+    />
+    <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo192.png" />
+    <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <title>Figma Document Processor - AI-Powered UI Generation</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+          'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+          sans-serif;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .container {
+        background: rgba(255, 255, 255, 0.95);
+        backdrop-filter: blur(20px);
+        border-radius: 20px;
+        padding: 3rem;
+        box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+        text-align: center;
+        max-width: 600px;
+        margin: 2rem;
+      }
+
+      .logo {
+        width: 80px;
+        height: 80px;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        border-radius: 20px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0 auto 2rem;
+        color: white;
+        font-size: 2rem;
+      }
+
+      h1 {
+        font-size: 2.5rem;
+        font-weight: 700;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        margin-bottom: 1rem;
+      }
+
+      .subtitle {
+        color: #6b7280;
+        font-size: 1.25rem;
+        margin-bottom: 2rem;
+        line-height: 1.6;
+      }
+
+      .upload-area {
+        border: 3px dashed #d1d5db;
+        border-radius: 16px;
+        padding: 3rem 2rem;
+        margin: 2rem 0;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        background: #f9fafb;
+      }
+
+      .upload-area:hover {
+        border-color: #667eea;
+        background: #f0f9ff;
+        transform: translateY(-2px);
+      }
+
+      .upload-icon {
+        font-size: 3rem;
+        margin-bottom: 1rem;
+      }
+
+      .upload-text {
+        font-size: 1.25rem;
+        font-weight: 500;
+        color: #374151;
+        margin-bottom: 0.5rem;
+      }
+
+      .upload-hint {
+        color: #6b7280;
+        font-size: 0.875rem;
+      }
+
+      .form-group {
+        margin: 2rem 0;
+        text-align: left;
+      }
+
+      .form-label {
+        display: block;
+        margin-bottom: 0.5rem;
+        font-weight: 500;
+        color: #374151;
+      }
+
+      .form-input {
+        width: 100%;
+        padding: 0.75rem 1rem;
+        border: 2px solid #e5e7eb;
+        border-radius: 8px;
+        font-size: 1rem;
+        transition: all 0.3s ease;
+        background: white;
+      }
+
+      .form-input:focus {
+        outline: none;
+        border-color: #667eea;
+        box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+      }
+
+      .btn {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+        border: none;
+        padding: 1rem 2rem;
+        border-radius: 12px;
+        font-size: 1.125rem;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        position: relative;
+        overflow: hidden;
+        margin: 1rem;
+        min-width: 200px;
+      }
+
+      .btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+      }
+
+      .btn::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: -100%;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+        transition: left 0.5s;
+      }
+
+      .btn:hover::before {
+        left: 100%;
+      }
+
+      .features {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 1.5rem;
+        margin-top: 3rem;
+      }
+
+      .feature {
+        text-align: center;
+        padding: 1.5rem;
+        background: white;
+        border-radius: 12px;
+        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        transition: all 0.3s ease;
+      }
+
+      .feature:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+      }
+
+      .feature-icon {
+        font-size: 2rem;
+        margin-bottom: 1rem;
+      }
+
+      .feature h3 {
+        font-size: 1.125rem;
+        font-weight: 600;
+        color: #1f2937;
+        margin-bottom: 0.5rem;
+      }
+
+      .feature p {
+        color: #6b7280;
+        font-size: 0.875rem;
+        line-height: 1.5;
+      }
+
+      .status {
+        margin-top: 2rem;
+        padding: 1rem;
+        border-radius: 8px;
+        display: none;
+      }
+
+      .status.success {
+        background: #f0fdf4;
+        border: 1px solid #bbf7d0;
+        color: #166534;
+      }
+
+      .status.error {
+        background: #fef2f2;
+        border: 1px solid #fecaca;
+        color: #dc2626;
+      }
+
+      @media (max-width: 768px) {
+        .container {
+          padding: 2rem 1.5rem;
+          margin: 1rem;
+        }
+        
+        h1 {
+          font-size: 2rem;
+        }
+        
+        .subtitle {
+          font-size: 1rem;
+        }
+        
+        .features {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="logo">✨</div>
+      <h1>Figma Document Processor</h1>
+      <p class="subtitle">Transform your documents into beautiful, modern web interfaces with AI-powered UI generation</p>
+      
+      <div class="upload-area" onclick="document.getElementById('fileInput').click()">
+        <div class="upload-icon">📄</div>
+        <div class="upload-text">Click to upload your document</div>
+        <div class="upload-hint">Supports PDF, DOCX, TXT, and MD files up to 50MB</div>
+      </div>
+
+      <input type="file" id="fileInput" style="display: none;" accept=".pdf,.docx,.txt,.md" onchange="handleFileSelect(event)">
+
+      <div class="form-group">
+        <label class="form-label">API Host URL</label>
+        <input type="url" class="form-input" id="apiHost" value="http://localhost:3000" placeholder="http://localhost:3000">
+      </div>
+
+      <div class="form-group">
+        <label class="form-label">Chatflow ID</label>
+        <input type="text" class="form-input" id="chatflowId" value="f83d82fe-d422-47fa-b344-da660a3e93c9" placeholder="Your chatflow ID">
+      </div>
+
+      <button class="btn" onclick="processDocument()">
+        🚀 Generate Amazing UI
+      </button>
+
+      <div id="status" class="status"></div>
+
+      <div class="features">
+        <div class="feature">
+          <div class="feature-icon">🎨</div>
+          <h3>Modern Styling</h3>
+          <p>Beautiful Tailwind CSS with glass morphism effects</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">📱</div>
+          <h3>Responsive Design</h3>
+          <p>Mobile-first design that works on all devices</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">⚡</div>
+          <h3>AI Powered</h3>
+          <p>Intelligent UI generation with Flowise AI</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">💾</div>
+          <h3>Instant Download</h3>
+          <p>Get your generated files as a ZIP package</p>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      let selectedFile = null;
+
+      function handleFileSelect(event) {
+        const file = event.target.files[0];
+        if (file) {
+          selectedFile = file;
+          document.querySelector('.upload-text').textContent = `Selected: ${file.name}`;
+          document.querySelector('.upload-area').style.borderColor = '#22c55e';
+          document.querySelector('.upload-area').style.background = '#f0fdf4';
+          showStatus(`File selected: ${file.name}`, 'success');
+        }
+      }
+
+      function showStatus(message, type) {
+        const status = document.getElementById('status');
+        status.textContent = message;
+        status.className = `status ${type}`;
+        status.style.display = 'block';
+        
+        setTimeout(() => {
+          status.style.display = 'none';
+        }, 5000);
+      }
+
+      async function processDocument() {
+        if (!selectedFile) {
+          showStatus('Please select a file first', 'error');
+          return;
+        }
+
+        const apiHost = document.getElementById('apiHost').value;
+        const chatflowId = document.getElementById('chatflowId').value;
+
+        if (!apiHost || !chatflowId) {
+          showStatus('Please fill in all fields', 'error');
+          return;
+        }
+
+        try {
+          showStatus('Uploading file...', 'success');
+          
+          // Upload file
+          const formData = new FormData();
+          formData.append('document', selectedFile);
+
+          const uploadResponse = await fetch('/api/upload', {
+            method: 'POST',
+            body: formData
+          });
+
+          let uploadResult;
+          if (uploadResponse.ok) {
+            // Try JSON first
+            try {
+              uploadResult = await uploadResponse.json();
+            } catch (e) {
+              const text = await uploadResponse.text();
+              throw new Error(text && text.startsWith('<!DOCTYPE') ? 'Server returned HTML for /api/upload. Is the server running at localhost:5000?' : (text || 'Upload failed'));
+            }
+          } else {
+            const text = await uploadResponse.text();
+            try {
+              const maybeJson = JSON.parse(text);
+              throw new Error(maybeJson.error || 'Upload failed');
+            } catch {
+              throw new Error(text || `Upload failed with status ${uploadResponse.status}`);
+            }
+          }
+          
+          if (!uploadResult.success) {
+            throw new Error(uploadResult.error);
+          }
+
+          showStatus('Processing document...', 'success');
+
+          // Process document
+          const processResponse = await fetch('/api/process', {
+            method: 'POST',
+            headers: {
+              'Content-Type': 'application/json'
+            },
+            body: JSON.stringify({
+              fileId: uploadResult.fileId,
+              fileName: uploadResult.fileName,
+              filePath: uploadResult.filePath,
+              apiHost: apiHost,
+              chatflowId: chatflowId,
+              mode: 'flowise'
+            })
+          });
+
+          let processResult;
+          if (processResponse.ok) {
+            try {
+              processResult = await processResponse.json();
+            } catch (e) {
+              const text = await processResponse.text();
+              throw new Error(text && text.startsWith('<!DOCTYPE') ? 'Server returned HTML for /api/process. Check server logs.' : (text || 'Processing failed'));
+            }
+          } else {
+            const text = await processResponse.text();
+            try {
+              const maybeJson = JSON.parse(text);
+              throw new Error(maybeJson.error || 'Processing failed');
+            } catch {
+              throw new Error(text || `Processing failed with status ${processResponse.status}`);
+            }
+          }
+          
+          if (!processResult.success) {
+            throw new Error(processResult.error);
+          }
+
+          showStatus('Processing complete! Downloading...', 'success');
+
+          // Download results
+          window.open(`/api/download/${processResult.fileId}`, '_blank');
+          
+          showStatus('🎉 Success! Your amazing UI has been generated and downloaded!', 'success');
+
+        } catch (error) {
+          console.error('Error:', error);
+          showStatus(`Error: ${error.message}`, 'error');
+        }
+      }
+
+      // Add drag and drop functionality
+      const uploadArea = document.querySelector('.upload-area');
+
+      uploadArea.addEventListener('dragover', (e) => {
+        e.preventDefault();
+        uploadArea.style.borderColor = '#667eea';
+        uploadArea.style.background = '#f0f9ff';
+      });
+
+      uploadArea.addEventListener('dragleave', (e) => {
+        e.preventDefault();
+        uploadArea.style.borderColor = '#d1d5db';
+        uploadArea.style.background = '#f9fafb';
+      });
+
+      uploadArea.addEventListener('drop', (e) => {
+        e.preventDefault();
+        uploadArea.style.borderColor = '#d1d5db';
+        uploadArea.style.background = '#f9fafb';
+        
+        const files = e.dataTransfer.files;
+        if (files.length > 0) {
+          selectedFile = files[0];
+          document.querySelector('.upload-text').textContent = `Selected: ${files[0].name}`;
+          uploadArea.style.borderColor = '#22c55e';
+          uploadArea.style.background = '#f0fdf4';
+          showStatus(`File selected: ${files[0].name}`, 'success');
+        }
+      });
+    </script>
+  </body>
+</html>

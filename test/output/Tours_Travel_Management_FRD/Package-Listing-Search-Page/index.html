@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - Package Listing & Search</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="page-header">
+        <div class="logo">Company Logo</div>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Packages</a>
+            <a href="#">About Us</a>
+            <a href="#">[User Name]</a>
+        </nav>
+    </header>
+    <main class="page-container">
+        <aside class="filters">
+            <h3>Filter Packages</h3>
+            <div class="filter-group">
+                <label for="destination">Destination</label>
+                <input type="text" id="destination" placeholder="e.g. Paris, France">
+            </div>
+            <div class="filter-group">
+                <label for="category">Category</label>
+                <select id="category">
+                    <option>All</option>
+                    <option>Adventure</option>
+                    <option>Luxury</option>
+                    <option>International</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <label>Price Range</label>
+                <div class="price-inputs">
+                    <input type="text" placeholder="Min"> - <input type="text" placeholder="Max">
+                </div>
+            </div>
+            <div class="filter-group">
+                <label for="duration">Duration (days)</label>
+                <input type="text" id="duration">
+            </div>
+            <button class="btn">Apply Filters</button>
+        </aside>
+        <section class="package-list">
+            <h2>Showing 12 Travel Packages</h2>
+            <div class="package-grid">
+                <div class="package-card">
+                    <div class="image-placeholder"></div>
+                    <h3>Adventure in the Alps</h3>
+                    <p class="package-meta">7 Days | Adventure</p>
+                    <p class="package-price">$1,200</p>
+                    <button class="btn">View Details</button>
+                </div>
+                <div class="package-card">
+                    <div class="image-placeholder"></div>
+                    <h3>Parisian Romance Tour</h3>
+                    <p class="package-meta">5 Days | Luxury</p>
+                    <p class="package-price">$2,500</p>
+                    <button class="btn">View Details</button>
+                </div>
+                <div class="package-card">
+                    <div class="image-placeholder"></div>
+                    <h3>Tropical Island Getaway</h3>
+                    <p class="package-meta">10 Days | International</p>
+                    <p class="package-price">$3,000</p>
+                    <button class="btn">View Details</button>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

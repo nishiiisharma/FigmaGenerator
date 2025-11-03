@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom Tailwind Config -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              'sans': ['Inter', 'system-ui', 'sans-serif'],
+            },
+            colors: {
+              primary: {
+                50: '#eff6ff',
+                500: '#3b82f6',
+                600: '#2563eb',
+                700: '#1d4ed8',
+              },
+              secondary: {
+                50: '#f8fafc',
+                500: '#64748b',
+                600: '#475569',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - User Profile Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-br from-slate-50 to-blue-50 min-h-screen font-sans">
+    <div class="container">
+        <div class="bg-white/90 backdrop-blur-md rounded-xl shadow-lg p-6 mb-6 border border-gray-200">
+            <h1>User Profile</h1>
+            <button class="bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-white font-medium px-6 py-3 rounded-lg shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-200">Edit Profile</button>
+        </div>
+
+        <div class="profile-section">
+            <div class="image-placeholder profile-avatar"></div>
+            <div class="profile-summary">
+                <h2>John Doe</h2>
+                <p><strong>Role:</strong> Fleet Manager</p>
+            </div>
+        </div>
+
+        <div class="details-section">
+            <h3>Personal Details</h3>
+            <div class="detail-item">
+                <span class="detail-label">Full Name:</span>
+                <span class="detail-value">John Doe</span>
+            </div>
+            <div class="detail-item">
+                <span class="detail-label">Email Address:</span>
+                <span class="detail-value">john.doe@magrabi.com</span>
+            </div>
+            <div class="detail-item">
+                <span class="detail-label">Phone Number:</span>
+                <span class="detail-value">+971 50 123 4567</span>
+            </div>
+        </div>
+
+        <div class="details-section">
+            <h3>System Settings</h3>
+            <div class="detail-item">
+                <span class="detail-label">Assigned Vehicle:</span>
+                <span class="detail-value">DXB-12345</span>
+            </div>
+             <div class="detail-item">
+                <span class="detail-label">Access Level:</span>
+                <span class="detail-value">Manager</span>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
